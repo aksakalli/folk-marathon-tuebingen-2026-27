@@ -382,6 +382,14 @@ $(".view-toggle").addEventListener("click", event => {
 $("#venue").addEventListener("change", event => { state.venue = event.target.value; render(); });
 $("#search").addEventListener("input", event => { state.query = event.target.value; render(); });
 $("#saved-toggle").addEventListener("click", () => { state.savedOnly = !state.savedOnly; render(); });
+$("#about-open").addEventListener("click", () => $("#about-dialog").showModal());
+$("#about-close").addEventListener("click", () => $("#about-dialog").close());
+$("#about-dialog").addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    event.preventDefault();
+    event.currentTarget.close();
+  }
+});
 $("#dialog-close").addEventListener("click", () => $("#event-dialog").close());
 $("#event-dialog").addEventListener("keydown", event => {
   if (event.key === "Escape") {

@@ -12,16 +12,12 @@ button{color:inherit}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip-link{position:absolute;top:-60px;left:20px;background:var(--green);color:white;padding:12px;z-index:10}
 .skip-link:focus{top:10px}
-.site-header{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:20px 42px;border-bottom:1px solid var(--line)}
-.brand{text-decoration:none;font-weight:700;font-size:16px}
-.official-link{padding:10px 0;font-size:13px;font-weight:600;text-decoration:none}
 main{max-width:1116px;margin:auto}
 .hero{display:flex;align-items:center;justify-content:space-between;padding:32px 0;gap:32px;border-bottom:1px solid var(--line);margin-bottom:28px}
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;margin:0 0 10px;color:var(--muted)}
 h1{font-size:38px;line-height:1.2;letter-spacing:-.03em;margin:0 0 10px}
-.hero-description{font-size:15px;color:var(--muted);margin:0}
-.hero-meta{display:flex;gap:10px;align-items:center;margin-top:16px;font-size:13px;font-weight:600}
-.meta-dot{color:var(--muted)}
+.hero-subtitle{font-size:21px;font-weight:600;letter-spacing:normal;margin:0 0 12px}
+.hero-description{font-size:15px;color:var(--muted);margin:0;max-width:720px}
+.about-open{display:inline-block;padding:8px 0;min-height:44px;border:0;background:transparent;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px}
 .festival-logo{display:block;width:230px;height:auto;flex-shrink:0}
 .programme{padding-bottom:28px}
 .section-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:27px;gap:15px}
@@ -93,8 +89,6 @@ h3{font-weight:700;font-size:18px;margin:0}
 .notice{border:1px solid #e2c89b;background:#fff3df;padding:13px 16px;border-radius:8px;margin:12px 0;color:#715523;font-size:12px}
 .programme-footnote{margin:35px 0 5px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:12px;line-height:1.6}
 footer{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:27px 42px 35px;gap:24px}
-.footer-brand{text-decoration:none;font-size:15px;font-weight:700}
-.footer-brand span{display:block;font-size:10px;font-weight:500;color:var(--muted);letter-spacing:1px}
 footer p{font-size:12px;color:var(--muted);text-align:right;line-height:1.6}
 dialog{border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);padding:25px;max-width:580px;width:calc(100% - 30px);max-height:85dvh;box-shadow:0 12px 40px #0003}
 dialog::backdrop{background:#0008}
@@ -122,9 +116,9 @@ dialog::backdrop{background:#0008}
 .table-event .table-type{color:var(--event-color);font-size:9px}
 .table-event.compact>span{display:none}
 .table-event.compact strong{margin:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
-@media(min-width:1300px){.site-header,footer{max-width:1260px}main{max-width:1116px}}
+@media(min-width:1300px){footer{max-width:1260px}main{max-width:1116px}}
 @media(max-width:1199px){main{margin:0 42px}.slot-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:800px){.site-header{padding:18px 24px}.brand{font-size:15px}main{margin:0 24px}.hero{padding:28px 0;gap:20px}h1{font-size:32px}.festival-logo{width:180px}.venue-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.results-toolbar{align-items:flex-start;flex-direction:column;gap:15px}.day-button{min-width:88px}.venue-field select{width:210px}footer{padding-left:24px;padding-right:24px}}
+@media(max-width:800px){main{margin:0 24px}.hero{padding:28px 0;gap:20px}h1{font-size:32px}.festival-logo{width:180px}.venue-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.results-toolbar{align-items:flex-start;flex-direction:column;gap:15px}.day-button{min-width:88px}.venue-field select{width:210px}footer{padding-left:24px;padding-right:24px}}
 @media(max-width:540px){.site-header{padding:16px 20px}.brand{font-size:13px}nav{gap:13px;font-size:12px}main{margin:0 20px}.hero{align-items:flex-start;gap:12px;padding:24px 0}.hero-copy{min-width:0}.hero .eyebrow{font-size:10px;letter-spacing:.05em}h1{font-size:26px;margin:0 0 8px}.hero-description{font-size:13px}.festival-logo{width:120px;max-width:35%;margin-top:2px}.hero-meta{font-size:12px;gap:6px;margin-top:14px;flex-wrap:wrap}.section-heading{margin-bottom:19px}h2{font-size:21px}.saved-toggle{padding:8px 10px;font-size:12px;gap:6px}.date-strip{margin-right:-20px;padding-right:20px;gap:7px}.day-button{min-width:82px;min-height:76px;padding:8px 6px}.day-button .date{font-size:16px}.day-button .weekday{font-size:10px}.type-filters{margin-right:-20px;padding-right:20px;gap:6px}.type-filters button{font-size:12px;padding:8px 12px}.search-row{flex-direction:column;gap:9px}.search-field input{min-height:44px}.venue-field select{width:100%}.results-toolbar{padding-top:23px;gap:16px}.view-toggle{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}.view-toggle button{padding:8px 7px}.schedule-note{font-size:12px;line-height:1.6;margin-bottom:20px}.timeline-slot{grid-template-columns:45px 1fr;gap:10px;margin-bottom:18px}.slot-time{font-size:13px;padding-top:15px}.slot-time:after{right:-3px;top:21px;width:4px;height:4px}.slot-cards{grid-template-columns:1fr;padding-left:12px;gap:10px}.event-card{padding:12px 13px}.card-top{margin-bottom:5px}.event-title{font-size:14px;margin-bottom:6px}.card-time{margin-bottom:7px}.card-host{margin-bottom:10px}.venue-cards{grid-template-columns:1fr}.programme-footnote p{margin:0}footer{align-items:flex-start;padding:22px 20px;flex-direction:column;gap:10px}footer p{text-align:left;margin:0}.timetable-scroll{max-height:65dvh}dialog{padding:20px}.dialog-actions button{flex:1}.save-button{min-width:44px;min-height:44px;margin:-7px -8px -7px 0}.event-title:after{top:48px;bottom:38px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.official-link,.hero,.filters,.saved-toggle,.view-toggle,.date-strip,.save-button,footer,.programme-footnote{display:none}main{margin:0}.event-card{break-inside:avoid}.slot-cards{grid-template-columns:repeat(2,1fr)}.timetable-scroll{max-height:none;overflow:visible}body{background:white}.event-title:after{display:none}}
+@media print{.hero,.filters,.saved-toggle,.view-toggle,.date-strip,.save-button,footer,.programme-footnote{display:none}main{margin:0}.event-card{break-inside:avoid}.slot-cards{grid-template-columns:repeat(2,1fr)}.timetable-scroll{max-height:none;overflow:visible}body{background:white}.event-title:after{display:none}}
