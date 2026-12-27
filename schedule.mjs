@@ -9,25 +9,38 @@ export function dayOf(event) {
   return event.start.slice(0, 10);
 }
 
+function previousDay(day) {
+  const date = new Date(`${day}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() - 1);
+  return date.toISOString().slice(0, 10);
+}
+
+export function scheduleDay(event) {
+  const day = dayOf(event);
+  const performance = event.type === "performance" || event.types?.includes("performance");
+  return !event.allDay && performance && Number(event.start.slice(11, 13)) < 7 ? previousDay(day) : day;
+}
+
 export function initialDay(days, requestedDay, now = new Date()) {
   if (requestedDay === "all" || days.includes(requestedDay)) return requestedDay;
   const parts = new Intl.DateTimeFormat("en-GB", {
-    timeZone: "Europe/Berlin", year: "numeric", month: "2-digit", day: "2-digit",
+    timeZone: "Europe/Berlin", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hourCycle: "h23",
   }).formatToParts(now);
   const value = type => parts.find(part => part.type === type).value;
   const today = `${value("year")}-${value("month")}-${value("day")}`;
-  return days.includes(today) ? today : "all";
+  const festivalDay = Number(value("hour")) < 7 ? previousDay(today) : today;
+  return days.includes(festivalDay) ? festivalDay : "all";
 }
 
 export function filterEvents(events, { day = "all", type = "all", venue = "all", query = "", savedOnly = false }, saved = new Set()) {
   const needle = query.trim().toLocaleLowerCase();
   return events.filter(event =>
-    (day === "all" || dayOf(event) === day) &&
+    (day === "all" || scheduleDay(event) === day) &&
     (type === "all" || event.type === type || event.types?.includes(type)) &&
     (venue === "all" || event.venue === venue) &&
     (!savedOnly || saved.has(event.id)) &&
     (!needle || [event.title, event.venue, event.description, ...event.categories].join(" ").toLocaleLowerCase().includes(needle))
-  ).sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
+  ).sort((a, b) => scheduleDay(a).localeCompare(scheduleDay(b)) || a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
 }
 
 export function minutesOnDay(timestamp, day) {

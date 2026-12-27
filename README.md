@@ -10,7 +10,7 @@ A mobile-friendly, unofficial companion to the [official programme](https://tueb
 - Event details, directions, official source links, and `.ics` calendar downloads.
 - Keyboard navigation, responsive phone layout, and print styling.
 
-All times are **Europe/Berlin (CET)**, regardless of the visitor's timezone. Events are grouped by the calendar day they **start**; overnight events show their end date and extend beyond midnight in the timetable. The initial view opens the current day in Tübingen if it has events, or all days otherwise. A day specified in the URL takes precedence. This edition includes a related external event on 27 December, before the festival's 28 December–2 January dates.
+All times are **Europe/Berlin (CET)**, regardless of the visitor's timezone. Performances starting from midnight until 06:59 are grouped with the previous festival day; their actual start date is shown. Other events remain on the calendar day they start. Overnight events show their end date and extend beyond midnight in the timetable. Before 07:00 the initial view opens the previous festival day; otherwise it opens today's festival day. If that day has no events, it shows all days. A day specified in the URL takes precedence. This edition includes a related external event on 27 December, before the festival's 28 December–2 January dates.
 
 ## Local preview
 

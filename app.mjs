@@ -1,4 +1,4 @@
-import { TYPES, dayOf, initialDay, filterEvents, minutesOnDay, layoutEvents, calendarFile } from "./schedule.mjs";
+import { TYPES, dayOf, scheduleDay, initialDay, filterEvents, minutesOnDay, layoutEvents, calendarFile } from "./schedule.mjs";
 
 const $ = selector => document.querySelector(selector);
 const storageKey = "fm-tuebingen-2026-saved";
@@ -39,10 +39,11 @@ function formatDay(day) {
   return dateFormatter.format(new Date(`${day}T12:00:00Z`));
 }
 
-function timeRange(event) {
+function timeRange(event, showStartDate = true) {
   if (event.allDay) return "All day";
+  const startDate = showStartDate && scheduleDay(event) !== dayOf(event) ? ` (${shortDate.format(new Date(`${dayOf(event)}T12:00:00Z`))})` : "";
   const endDate = dayOf(event) === event.end.slice(0, 10) ? "" : ` (${shortDate.format(new Date(`${event.end.slice(0, 10)}T12:00:00Z`))})`;
-  return `${event.start.slice(11, 16)} – ${event.end.slice(11, 16)}${endDate}`;
+  return `${event.start.slice(11, 16)}${startDate} – ${event.end.slice(11, 16)}${endDate}`;
 }
 
 function typeLabel(event) {
@@ -119,12 +120,14 @@ function groupBy(list, key) {
 
 function timeline(list) {
   const fragment = document.createDocumentFragment();
-  for (const [time, items] of groupBy(list, event => event.start.slice(11, 16))) {
+  for (const [start, items] of groupBy(list, event => event.start.slice(0, 16))) {
+    const time = start.slice(11, 16);
+    const label = scheduleDay(items[0]) !== dayOf(items[0]) ? `${time} (${shortDate.format(new Date(`${dayOf(items[0])}T12:00:00Z`))})` : time;
     const slot = element("section", "timeline-slot");
-    slot.setAttribute("aria-label", `Events starting at ${time}`);
+    slot.setAttribute("aria-label", `Events starting at ${label}`);
     const cards = element("div", "slot-cards");
     cards.append(...items.map(card));
-    slot.append(element("div", "slot-time", time), cards);
+    slot.append(element("div", "slot-time", label), cards);
     fragment.append(slot);
   }
   return fragment;
@@ -215,7 +218,7 @@ function openEvent(event) {
   type.style.setProperty("--event-color", `var(--${event.type})`);
   type.style.setProperty("--event-tint", "#edf0e5");
   $("#dialog-title").textContent = event.title;
-  $("#dialog-time").textContent = `${formatDay(dayOf(event))} · ${timeRange(event)} · CET`;
+  $("#dialog-time").textContent = `${formatDay(dayOf(event))} · ${timeRange(event, false)} · CET`;
   $("#dialog-venue").textContent = [event.venue, event.address].filter(Boolean).join(" · ");
   $("#dialog-description").textContent = event.description || "No description has been published yet. See the official event page for details.";
   $("#dialog-cost").textContent = event.cost ? `Entry / suggested donation: ${event.cost}` : "Check the official event page for entry and donation details.";
@@ -266,7 +269,7 @@ function render() {
     empty.append(reset);
     root.append(empty);
   } else {
-    for (const [day, items] of groupBy(list, dayOf)) {
+    for (const [day, items] of groupBy(list, scheduleDay)) {
       if (state.day === "all") root.append(element("h3", "day-group-heading", formatDay(day)));
       root.append(state.view === "timetable" ? timetable(items, day) : state.view === "venues" ? venueView(items) : timeline(items));
     }
@@ -284,7 +287,7 @@ function buildControls() {
     const date = new Date(`${day}T12:00:00Z`);
     const button = element("button", "day-button");
     button.dataset.day = day;
-    const count = events.filter(event => dayOf(event) === day).length;
+    const count = events.filter(event => scheduleDay(event) === day).length;
     const countLabel = `${count} ${count === 1 ? "event" : "events"}`;
     button.setAttribute("aria-label", `${formatDay(day)}, ${countLabel}`);
     button.append(element("span", "weekday", new Intl.DateTimeFormat("en-GB", { weekday: "short", timeZone: "UTC" }).format(date)),
@@ -329,7 +332,7 @@ async function init() {
       }
       return { ...event, title: plainText(event.title), venue: plainText(event.venue), description: plainText(event.description), cost: plainText(event.cost), categories: event.categories.map(plainText), url: safeUrl(event.url) };
     });
-    days = [...new Set(events.map(dayOf))].sort();
+    days = [...new Set(events.map(scheduleDay))].sort();
     readSaved();
     saved = new Set([...saved].filter(id => events.some(event => event.id === id)));
     buildControls();

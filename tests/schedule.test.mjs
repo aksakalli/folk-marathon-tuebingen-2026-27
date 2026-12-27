@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { initialDay, filterEvents, layoutEvents, minutesOnDay, calendarFile, TYPES } from "../schedule.mjs";
+import { dayOf, scheduleDay, initialDay, filterEvents, layoutEvents, minutesOnDay, calendarFile, TYPES } from "../schedule.mjs";
 
 const event = (id, start, end, extra = {}) => ({
   id, title: `Event ${id}`, type: "workshop", start: `2026-12-31T${start}:00`,
@@ -10,14 +10,37 @@ const event = (id, start, end, extra = {}) => ({
   startUtc: "2026-12-31T09:00:00Z", endUtc: "2026-12-31T10:00:00Z", ...extra,
 });
 
-test("initial day uses the Tübingen date unless a valid day is explicitly requested", () => {
+test("initial day follows the 07:00 Tübingen boundary unless explicitly requested", () => {
   const days = ["2026-12-27", "2026-12-28", "2027-01-01"];
   const nearMidnight = new Date("2026-12-27T23:30:00Z");
-  assert.equal(initialDay(days, null, nearMidnight), "2026-12-28");
-  assert.equal(initialDay(days, "2026-12-27", nearMidnight), "2026-12-27");
+  assert.equal(initialDay(days, null, nearMidnight), "2026-12-27");
+  assert.equal(initialDay(days, "2026-12-28", nearMidnight), "2026-12-28");
   assert.equal(initialDay(days, "all", nearMidnight), "all");
-  assert.equal(initialDay(days, "invalid", nearMidnight), "2026-12-28");
+  assert.equal(initialDay(days, "invalid", nearMidnight), "2026-12-27");
+  assert.equal(initialDay(days, null, new Date("2026-12-28T05:59:00Z")), "2026-12-27");
+  assert.equal(initialDay(days, null, new Date("2026-12-28T06:00:00Z")), "2026-12-28");
+  assert.equal(initialDay(days, null, new Date("2027-01-01T04:00:00Z")), "all");
   assert.equal(initialDay(days, null, new Date("2027-01-03T12:00:00Z")), "all");
+});
+
+test("only performances before 07:00 move to the previous festival day", () => {
+  const performance = (id, time, extra = {}) => event(id, "23:00", "23:30", {
+    type: "performance", start: `2027-01-01T${time}:00`, end: "2027-01-01T08:00:00", ...extra,
+  });
+  const midnight = performance(1, "00:00");
+  const early = performance(2, "06:59");
+  const cutoff = performance(3, "07:00");
+  const jam = performance(4, "01:00", { type: "jam" });
+  const allDay = performance(5, "00:00", { allDay: true });
+  const evening = event(6, "23:00", "23:30", { type: "performance" });
+  assert.equal(dayOf(early), "2027-01-01");
+  assert.deepEqual([midnight, early, cutoff, jam, allDay].map(scheduleDay),
+    ["2026-12-31", "2026-12-31", "2027-01-01", "2027-01-01", "2027-01-01"]);
+  const list = [early, cutoff, jam, midnight, evening, allDay];
+  assert.deepEqual(filterEvents(list, { day: "2026-12-31" }).map(item => item.id), [6, 1, 2]);
+  assert.deepEqual(filterEvents(list, { day: "2027-01-01" }).map(item => item.id), [5, 4, 3]);
+  assert.deepEqual(filterEvents(list, { day: "all" }).map(item => item.id), [6, 1, 2, 5, 4, 3]);
+  assert.equal(layoutEvents([early], "2026-12-31")[0].start, 1859);
 });
 
 test("filters combine day, type, venue, decoded search, and saved programme", () => {
