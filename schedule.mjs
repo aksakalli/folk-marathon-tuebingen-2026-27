@@ -9,6 +9,16 @@ export function dayOf(event) {
   return event.start.slice(0, 10);
 }
 
+export function initialDay(days, requestedDay, now = new Date()) {
+  if (requestedDay === "all" || days.includes(requestedDay)) return requestedDay;
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Berlin", year: "numeric", month: "2-digit", day: "2-digit",
+  }).formatToParts(now);
+  const value = type => parts.find(part => part.type === type).value;
+  const today = `${value("year")}-${value("month")}-${value("day")}`;
+  return days.includes(today) ? today : "all";
+}
+
 export function filterEvents(events, { day = "all", type = "all", venue = "all", query = "", savedOnly = false }, saved = new Set()) {
   const needle = query.trim().toLocaleLowerCase();
   return events.filter(event =>

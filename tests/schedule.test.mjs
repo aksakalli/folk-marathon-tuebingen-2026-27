@@ -1,13 +1,23 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { filterEvents, layoutEvents, minutesOnDay, calendarFile, TYPES } from "../schedule.mjs";
+import { initialDay, filterEvents, layoutEvents, minutesOnDay, calendarFile, TYPES } from "../schedule.mjs";
 
 const event = (id, start, end, extra = {}) => ({
   id, title: `Event ${id}`, type: "workshop", start: `2026-12-31T${start}:00`,
   end: `2026-12-31T${end}:00`, venue: "Sudhaus: Red Room", description: "With: Marie",
   categories: ["Vocal"], address: "Tübingen", url: "https://tuebingen.folkmarathon.org/",
   startUtc: "2026-12-31T09:00:00Z", endUtc: "2026-12-31T10:00:00Z", ...extra,
+});
+
+test("initial day uses the Tübingen date unless a valid day is explicitly requested", () => {
+  const days = ["2026-12-27", "2026-12-28", "2027-01-01"];
+  const nearMidnight = new Date("2026-12-27T23:30:00Z");
+  assert.equal(initialDay(days, null, nearMidnight), "2026-12-28");
+  assert.equal(initialDay(days, "2026-12-27", nearMidnight), "2026-12-27");
+  assert.equal(initialDay(days, "all", nearMidnight), "all");
+  assert.equal(initialDay(days, "invalid", nearMidnight), "2026-12-28");
+  assert.equal(initialDay(days, null, new Date("2027-01-03T12:00:00Z")), "all");
 });
 
 test("filters combine day, type, venue, decoded search, and saved programme", () => {

@@ -1,4 +1,4 @@
-import { TYPES, dayOf, filterEvents, minutesOnDay, layoutEvents, calendarFile } from "./schedule.mjs";
+import { TYPES, dayOf, initialDay, filterEvents, minutesOnDay, layoutEvents, calendarFile } from "./schedule.mjs";
 
 const $ = selector => document.querySelector(selector);
 const storageKey = "fm-tuebingen-2026-saved";
@@ -9,6 +9,7 @@ let events = [];
 let days = [];
 let saved = new Set();
 let activeEvent;
+let explicitDay = false;
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -228,7 +229,9 @@ function openEvent(event) {
 
 function syncUrl() {
   const url = new URL(location.href);
-  for (const key of ["day", "type", "venue", "view", "query"]) {
+  if (explicitDay) url.searchParams.set("day", state.day);
+  else url.searchParams.delete("day");
+  for (const key of ["type", "venue", "view", "query"]) {
     if (state[key] && state[key] !== "all") url.searchParams.set(key, state[key]);
     else url.searchParams.delete(key);
   }
@@ -255,6 +258,7 @@ function render() {
     const reset = element("button", "secondary-button", "Show all events");
     reset.addEventListener("click", () => {
       Object.assign(state, { day: "all", type: "all", venue: "all", query: "", savedOnly: false });
+      explicitDay = true;
       $("#search").value = "";
       $("#venue").value = "all";
       render();
@@ -297,8 +301,9 @@ function buildControls() {
 
 function restoreState() {
   const params = new URLSearchParams(location.search);
-  const defaultDay = events.find(event => event.type === "workshop")?.start.slice(0, 10) || days[0];
-  state.day = params.get("day") === "all" ? "all" : days.includes(params.get("day")) ? params.get("day") : defaultDay;
+  const requestedDay = params.get("day");
+  explicitDay = requestedDay === "all" || days.includes(requestedDay);
+  state.day = initialDay(days, requestedDay);
   if (Object.hasOwn(TYPES, params.get("type"))) state.type = params.get("type");
   if (events.some(event => event.venue === params.get("venue"))) state.venue = params.get("venue");
   if (["timeline", "venues", "timetable"].includes(params.get("view"))) state.view = params.get("view");
@@ -356,6 +361,7 @@ $("#days").addEventListener("click", event => {
   const button = event.target.closest("[data-day]");
   if (!button) return;
   state.day = button.dataset.day;
+  explicitDay = true;
   render();
 });
 $("#types").addEventListener("click", event => {
