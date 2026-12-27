@@ -34,7 +34,7 @@ jobs:
       - name: Assemble static site
         run: |
           mkdir -p _site/data
-          cp index.html styles.css app.mjs schedule.mjs _site/
+          cp index.html styles.css app.mjs schedule.mjs logo.png _site/
           cp data/events.json _site/data/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

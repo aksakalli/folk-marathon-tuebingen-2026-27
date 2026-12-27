@@ -20,7 +20,7 @@ Serve this directory with a static HTTP server (ES modules and JSON fetching req
 python3 -m http.server 8000
 ```
 
-Open <http://localhost:8000>. The site works under a GitHub Pages repository subpath too. Google Fonts is optional; local fallback fonts are used when unavailable.
+Open <http://localhost:8000>. The site works under a GitHub Pages repository subpath too.
 
 ## Updating the programme
 
@@ -47,8 +47,8 @@ Refreshing replaces manual JSON edits. If maintaining your own snapshot, remove 
 
 The included workflow refreshes the source data, runs the tests, and deploys only the static assets. It also refreshes daily at 05:17 UTC. A failed refresh fails deployment rather than publishing a misleading empty programme; the last successful deployment stays available. Scheduled refreshes update the deployed snapshot, not the committed JSON. GitHub scheduled workflows run only on the default branch and may be delayed. Disable the schedule after the festival.
 
+If `configure-pages` reports “Get Pages site failed” or “Not Found”, enable Pages using **Settings → Pages → Build and deployment → GitHub Actions**, then rerun the workflow.
+
 ### Alternative: `gh-pages` branch
 
-Publish `index.html`, `styles.css`, `app.mjs`, `schedule.mjs`, and `data/events.json` at the root of a `gh-pages` branch. Choose **Deploy from a branch → gh-pages → / (root)** in Pages settings. Refresh data locally and push changes when needed; disable the Actions workflow to avoid two competing deployments.
-
-No repository has been created or pushed by this project.
+Publish `index.html`, `styles.css`, `app.mjs`, `schedule.mjs`, `logo.png`, and `data/events.json` at the root of a `gh-pages` branch. Choose **Deploy from a branch → gh-pages → / (root)** in Pages settings. Refresh data locally and push changes when needed; disable the Actions workflow to avoid two competing deployments.

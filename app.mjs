@@ -99,7 +99,7 @@ function card(event) {
   if (event.end.slice(0, 10) !== dayOf(event)) time.append(element("span", "overnight", "overnight"));
   const host = event.description.match(/^With:\s*(.+)$/m)?.[1];
   const bottom = element("div", "card-bottom");
-  bottom.append(element("span", "location", `⌖ ${event.venue}`), element("span", "arrow", "↗"));
+  bottom.append(element("span", "location", event.venue));
   article.append(top, title, time);
   if (host) article.append(element("p", "card-host", `With ${host}`));
   article.append(bottom);
@@ -240,7 +240,7 @@ function syncUrl() {
 function render() {
   const list = filterEvents(events, state, saved);
   $("#day-heading").textContent = state.day === "all" ? "The whole festival" : formatDay(state.day);
-  $("#result-count").textContent = `${list.length} ${list.length === 1 ? "event" : "events"}${state.savedOnly ? " in your programme" : " to explore"} · ${state.day === "all" ? `${days.length} days` : "Find your next good thing"}`;
+  $("#result-count").textContent = `${list.length} ${list.length === 1 ? "event" : "events"}${state.savedOnly ? " in your programme" : ""}${state.day === "all" ? ` · ${days.length} days` : ""}`;
   $("#saved-count").textContent = saved.size;
   $("#saved-toggle").setAttribute("aria-pressed", String(state.savedOnly));
   document.querySelectorAll("[data-day]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.day === state.day)));
@@ -250,7 +250,7 @@ function render() {
   root.replaceChildren();
   if (!list.length) {
     const empty = element("div", "empty-state");
-    empty.append(element("h3", "", state.savedOnly && !saved.size ? "Your week, your rhythm." : "No events match just yet."),
+    empty.append(element("h3", "", state.savedOnly && !saved.size ? "No saved events yet." : "No matching events."),
       element("p", "", state.savedOnly && !saved.size ? "Tap the heart on any event to build your own programme." : "Try another day, venue, or event type."));
     const reset = element("button", "secondary-button", "Show all events");
     reset.addEventListener("click", () => {

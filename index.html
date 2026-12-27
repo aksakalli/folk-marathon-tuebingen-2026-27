@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#244a3b">
-  <meta name="description" content="Find your rhythm at Folk Marathon Tübingen 2026/27. Browse workshops, performances, jams, and your own saved programme.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Browse the Folk Marathon Tübingen 2026/27 programme by day, venue, or event type.">
   <title>Folk Marathon Tübingen · Your programme</title>
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.mjs"></script>
@@ -12,45 +12,22 @@
 <body>
   <a class="skip-link" href="#programme">Skip to programme</a>
   <header class="site-header">
-    <a class="brand" href="./" aria-label="Folk Marathon home">
-      <span class="brand-mark" aria-hidden="true">✳</span>
-      <span>folk marathon<span class="brand-subtitle">TÜBINGEN · 2026 / 27</span></span>
-    </a>
-    <nav aria-label="Main navigation">
-      <a class="nav-active" href="#programme">Programme</a>
-      <a href="https://tuebingen.folkmarathon.org/venues/" target="_blank" rel="noopener">Venues ↗</a>
-      <a class="official-link" href="https://tuebingen.folkmarathon.org/" target="_blank" rel="noopener">Festival website ↗</a>
-    </nav>
+    <span class="brand">Folk Marathon Tübingen</span>
+    <a class="official-link" href="https://tuebingen.folkmarathon.org/" target="_blank" rel="noopener">Festival website ↗</a>
   </header>
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="small-star" aria-hidden="true">✳</span> MUSIC. DANCE. GOOD COMPANY.</p>
-        <h1 id="hero-title">A little planning.<br>A lot of <em>folk.</em></h1>
-        <p class="hero-description">Find a workshop. Follow a tune. Stay for the jam.<br>Your pocket-sized guide to Folk Marathon Tübingen.</p>
+        <p class="eyebrow">TÜBINGEN · 2026 / 27</p>
+        <h1 id="hero-title">Festival programme</h1>
+        <p class="hero-description">Workshops, performances, jams and gatherings, all in one place.</p>
         <div class="hero-meta"><span>28 Dec 2026 — 2 Jan 2027</span><span class="meta-dot" aria-hidden="true">·</span><span>Tübingen, Germany</span></div>
       </div>
-      <div class="festival-art" aria-hidden="true">
-        <svg viewBox="0 0 360 270" fill="none">
-          <path d="M52 208C19 143 41 64 108 45C170 27 194 66 220 56C284 31 337 77 328 148C320 212 247 250 177 239C128 231 85 248 52 208Z" fill="#e8ead9"/>
-          <g transform="translate(173 124)" fill="#d9774c">
-            <ellipse rx="25" ry="70"/><ellipse rx="25" ry="70" transform="rotate(45)"/><ellipse rx="25" ry="70" transform="rotate(90)"/><ellipse rx="25" ry="70" transform="rotate(135)"/>
-            <circle r="23" fill="#f7f5ec"/><circle r="10" fill="#244a3b"/>
-          </g>
-          <path d="M82 238C98 208 107 185 103 153M103 186C81 188 69 174 66 155C90 151 106 167 103 186Z" stroke="#244a3b" stroke-width="5" stroke-linecap="round"/>
-          <path d="M223 230C253 203 270 175 279 142M258 184C282 186 296 171 300 155C277 151 261 164 258 184Z" stroke="#244a3b" stroke-width="5" stroke-linecap="round"/>
-          <path d="M281 49V92M260 70H302M266 55L296 85M296 55L266 85" stroke="#244a3b" stroke-width="4"/>
-          <path d="M67 75V99M55 87H79" stroke="#d9774c" stroke-width="4"/>
-          <path d="M216 19L222 33L237 35L225 45L228 60L215 52L202 60L205 45L193 35L209 33Z" fill="#dcbf66"/>
-          <circle cx="321" cy="209" r="6" fill="#dcbf66"/><circle cx="43" cy="122" r="5" fill="#244a3b"/>
-          <path d="M142 227C162 247 203 248 226 230" stroke="#d9774c" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
-        </svg>
-        <span class="art-note">made by people,<br>for people.</span>
-      </div>
+      <img class="festival-logo" src="./logo.png" width="2525" height="1632" alt="Folk Marathon Tübingen 2026/27">
     </section>
     <section id="programme" class="programme" aria-labelledby="programme-title">
       <div class="section-heading">
-        <div><p class="eyebrow">MAKE THE WEEK YOUR OWN</p><h2 id="programme-title">The programme<span class="title-dot">.</span></h2></div>
+        <h2 id="programme-title">Programme</h2>
         <button id="saved-toggle" class="saved-toggle" aria-pressed="false"><span aria-hidden="true">♡</span> My programme <span id="saved-count">0</span></button>
       </div>
       <div id="storage-notice" class="notice" role="status" hidden></div>
@@ -64,21 +41,21 @@
           <button data-type="other" aria-pressed="false"><i class="type-dot other"></i> Other</button>
         </div>
         <div class="search-row">
-          <label class="search-field"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search events, artists, or a room…" aria-label="Search events, artists, or a room"></label>
+          <label class="search-field"><input id="search" type="search" placeholder="Search events, artists, or a room…" aria-label="Search events, artists, or a room"></label>
           <label class="venue-field"><span class="sr-only">Filter by venue</span><select id="venue"><option value="all">All venues</option></select></label>
         </div>
       </div>
       <div class="results-toolbar">
         <div><h3 id="day-heading">Loading the programme…</h3><p id="result-count" role="status" aria-live="polite">Getting everything ready for you</p></div>
         <div class="view-toggle" role="group" aria-label="Programme view">
-          <button data-view="timeline" aria-pressed="true"><span aria-hidden="true">☷</span> Timeline</button>
-          <button data-view="venues" aria-pressed="false"><span aria-hidden="true">▥</span> Venues</button>
-          <button data-view="timetable" aria-pressed="false"><span aria-hidden="true">▦</span> Timetable</button>
+          <button data-view="timeline" aria-pressed="true">Timeline</button>
+          <button data-view="venues" aria-pressed="false">Venues</button>
+          <button data-view="timetable" aria-pressed="false">Timetable</button>
         </div>
       </div>
       <p id="schedule-note" class="schedule-note">All times are local to Tübingen (CET). After-midnight events stay on the day they start.</p>
-      <div id="events" aria-busy="true"><div class="loading-state">Gathering the tunes…</div></div>
-      <div class="programme-footnote"><span aria-hidden="true">✳</span><p>A grassroots festival, powered by all of us. Workshops and performances are donation-based.<br>Programme subject to change — check the official event page for the latest details.</p></div>
+      <div id="events" aria-busy="true"><div class="loading-state">Loading programme…</div></div>
+      <div class="programme-footnote"><p>Workshops and performances are donation-based. Programme subject to change; check the official event page for the latest details.</p></div>
     </section>
   </main>
   <footer><a class="footer-brand" href="https://tuebingen.folkmarathon.org/">folk marathon <span>tübingen</span></a><p>An unofficial, independent programme companion.<br><span id="updated">Data from the official festival website.</span> <a href="https://tuebingen.folkmarathon.org/programme/" target="_blank" rel="noopener">View source ↗</a></p></footer>
