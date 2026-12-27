@@ -1,0 +1,4195 @@
+{
+  "source": "https://tuebingen.folkmarathon.org/programme/",
+  "updatedAt": "2026-12-27T18:04:01.898Z",
+  "timezone": "Europe/Berlin",
+  "events": [
+    {
+      "id": 1247,
+      "title": "Natalia and the Eclectics",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-27T19:00:00",
+      "end": "2026-12-27T21:00:00",
+      "startUtc": "2026-12-27T18:00:00Z",
+      "endUtc": "2026-12-27T20:00:00Z",
+      "allDay": false,
+      "venue": "Café Haag",
+      "address": "Vor dem Haagtor 1, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/cafe-haag/",
+      "description": "<h2><b style='color:red;'>Note: Related, but EXTERNAL EVENT</b></h2>\n<p>Natalia and the Eclectics bring together a wonderfully eclectic group of musicians for a selection of songs that have always been with Natalia:</p>\n<ul>\n<li>David Torrejón (Chile), wandering double bassist &amp; guitarist</li>\n<li>Petru Dimitriu (Romania), academic electric guitarist</li>\n<li>Amparo Roda (Catalonia), goddess of the violin</li>\n<li>Natalia Borbarán (Chile), artist cum laude</li>\n</ul>\n<p>A live playlist that travels from the UK with Placebo and Portishead, through Spain with Mecano, and across the Atlantic to Soda Stereo. An eclectic mix, brought to you by the Eclectics.</p>\n<p>Free entry, donations welcome.<br />\nEintritt frei, Spenden willkommen. Kommt vorbei!</p>\n<p><a href=\"https://www.instagram.com/p/DhDVJ1miDMM/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Source: Instagram post by Natalia Babarua</a></p>\n<p>Picture: @manuel.c.visuals</p>",
+      "cost": "Free entry, donations welcome",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/natalia-and-the-eclectics/"
+    },
+    {
+      "id": 838,
+      "title": "Vagalan",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-28T20:00:00",
+      "end": "2026-12-28T21:00:00",
+      "startUtc": "2026-12-28T19:00:00Z",
+      "endUtc": "2026-12-28T20:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>Doors open: 19:30</p>\n<p>BalFolk from Tübingen &#8211; with a special guest!</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/vagalan/"
+    },
+    {
+      "id": 818,
+      "title": "Open Stage",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-28T20:30:00",
+      "end": "2026-12-28T23:00:00",
+      "startUtc": "2026-12-28T19:30:00Z",
+      "endUtc": "2026-12-28T22:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>Doors open: 20:00</p>\n<p>Open stage for spontaneous performing of any kind</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/open-stage/"
+    },
+    {
+      "id": 839,
+      "title": "TüFolk Orchestra",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-28T21:15:00",
+      "end": "2026-12-28T22:45:00",
+      "startUtc": "2026-12-28T20:15:00Z",
+      "endUtc": "2026-12-28T21:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>Tübingen Folk Orchestra &#8211; world music by the local folky gang</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/tufolk-orchestra/"
+    },
+    {
+      "id": 1017,
+      "title": "Late night jam (open)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2026-12-28T22:00:00",
+      "end": "2026-12-29T03:00:00",
+      "startUtc": "2026-12-28T21:00:00Z",
+      "endUtc": "2026-12-29T02:00:00Z",
+      "allDay": false,
+      "venue": "Frau Holle",
+      "address": "Haaggasse 15/2, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/frau-holle/",
+      "description": "<p>open jam</p>\n<p>End note: until 3 AM</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jam/"
+    },
+    {
+      "id": 1016,
+      "title": "Late night jams (Full Pass only)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2026-12-28T23:30:00",
+      "end": "2026-12-29T01:30:00",
+      "startUtc": "2026-12-28T22:30:00Z",
+      "endUtc": "2026-12-29T00:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>private event &#8211; geschlossene Gesellschaft &#8211; Full Pass holders only</p>\n<p>End note: open end (provisional calendar end: 01:30)</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jams/"
+    },
+    {
+      "id": 898,
+      "title": "Registration",
+      "type": "other",
+      "types": [
+        "other"
+      ],
+      "start": "2026-12-29T08:45:00",
+      "end": "2026-12-29T09:45:00",
+      "startUtc": "2026-12-29T07:45:00Z",
+      "endUtc": "2026-12-29T08:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Peripherie",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-peripherie/",
+      "description": "",
+      "cost": "",
+      "categories": [
+        "Registration"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/registration/"
+    },
+    {
+      "id": 899,
+      "title": "Musician&#8217;s Health",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T10:00:00",
+      "end": "2026-12-29T11:15:00",
+      "startUtc": "2026-12-29T09:00:00Z",
+      "endUtc": "2026-12-29T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: David Kaedi</p>\n<p>Type: health</p>\n<p>Learn how to practice sustainably, from a physiotherapist&#8217;s perspective: analyse movement, find specific exercises and build a healthy practice routine. Bring your instruments, music teachers welcome</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/musicians-health/"
+    },
+    {
+      "id": 900,
+      "title": "One French song and a Drone",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T10:00:00",
+      "end": "2026-12-29T11:15:00",
+      "startUtc": "2026-12-29T09:00:00Z",
+      "endUtc": "2026-12-29T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Claire Hiegel</p>\n<p>Type: music</p>\n<p>We will learn a french song and practice it on a drone (vocal), enjoying the transe and the vowels <3 For those who love old songs and drones !\n\n<em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/one-french-song-and-a-drone/"
+    },
+    {
+      "id": 901,
+      "title": "Songs of José Afonso",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T10:00:00",
+      "end": "2026-12-29T11:15:00",
+      "startUtc": "2026-12-29T09:00:00Z",
+      "endUtc": "2026-12-29T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Rita Garland</p>\n<p>Type: music</p>\n<p>Come and learn  2 songs by  Portuguese singer songwriter Jose Afonso</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/songs-of-jose-afonso/"
+    },
+    {
+      "id": 902,
+      "title": "Singing with full voice &#8211; The delights of Sacred Harp",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T10:00:00",
+      "end": "2026-12-29T11:15:00",
+      "startUtc": "2026-12-29T09:00:00Z",
+      "endUtc": "2026-12-29T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Greg Larson</p>\n<p>Type: music</p>\n<p>Sacred Harp (or Shape Note singing), is an a cappella tradition originating from the southern states of the USA. It is more about creating powerful &#038; astounding collective harmony, than any form of musical precision. Although based upon Christian hymns, the tradition is now totally secular, practiced by those of all faiths and none.<br />\nCheck out:<br />\n<iframe loading=\"lazy\" title=\"Sacred Harp - Shape, Rattle &amp; Roll - full documentary with subtitles\" width=\"640\" height=\"360\" src=\"https://www.youtube.com/embed/0J63JvsVFoU?start=208&amp;feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe><br />\n<iframe loading=\"lazy\" title=\"148 Jefferson - Second Ireland Sacred Harp Convention, 2012\" width=\"640\" height=\"360\" src=\"https://www.youtube.com/embed/9ADiux2txiU?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe><br />\nfor an idea of the vibe and the tradition in a modern context, or just put &#8216;sacred harp&#8217; into YouTube.<br />\nNo experience of reading music required, nor experience in singing 🙂</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/singing-with-full-voice-the-delights-of-sacred-harp/"
+    },
+    {
+      "id": 905,
+      "title": "Balfolk dances with Swabian dynamics",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T10:00:00",
+      "end": "2026-12-29T11:15:00",
+      "startUtc": "2026-12-29T09:00:00Z",
+      "endUtc": "2026-12-29T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Stefan Träuble</p>\n<p>Type: dance</p>\n<p>We take the basic steps of BalFolk couple dances and see how they were and are danced in the south west of Germany. Expect energy and covering some distance &#8211; for example in Schottische and Mazurka. We will dance to tunes from the vicinity of Tübingen and the Swabian Jura</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Balfolk",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/balfolk-dances-with-swabian-dynamics/"
+    },
+    {
+      "id": 906,
+      "title": "Dancing with all Abilities",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T11:30:00",
+      "end": "2026-12-29T12:45:00",
+      "startUtc": "2026-12-29T10:30:00Z",
+      "endUtc": "2026-12-29T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Sitha Reis</p>\n<p>Type: dance</p>\n<p>Let&#8217;s share our ideas how to make Folk Dance and Festivals more inclusive. I will share a concept and idea to adapt movements and choreographies. Do you have experience and ideas? Let&#8217;s share and get creative!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/dancing-with-all-abilities/"
+    },
+    {
+      "id": 907,
+      "title": "Polyfunny &#8211; fun, goosebumps &#038; good vibes !",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T11:30:00",
+      "end": "2026-12-29T12:45:00",
+      "startUtc": "2026-12-29T10:30:00Z",
+      "endUtc": "2026-12-29T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Marie Zinnen</p>\n<p>Type: music</p>\n<p>&#8220;Polyfunny&#8221; is a vocal workshop<br />\nWarm up + happy transmission of one or two traditional songs with several voices.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/polyfunny-fun-goosebumps-good-vibes/"
+    },
+    {
+      "id": 908,
+      "title": "Awareness FM &#8211; interest group",
+      "type": "other",
+      "types": [
+        "workshop",
+        "other"
+      ],
+      "start": "2026-12-29T11:30:00",
+      "end": "2026-12-29T12:45:00",
+      "startUtc": "2026-12-29T10:30:00Z",
+      "endUtc": "2026-12-29T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: FM-Tü Team</p>\n<p>Open discussion rounds about awareness concept/toolkits/&#8221;howtos&#8221; during Folk Marathon</p>",
+      "cost": "",
+      "categories": [
+        "Gathering",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/awareness-fm-interest-group/"
+    },
+    {
+      "id": 909,
+      "title": "Arrangement Workshop",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T11:30:00",
+      "end": "2026-12-29T12:45:00",
+      "startUtc": "2026-12-29T10:30:00Z",
+      "endUtc": "2026-12-29T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Christoph Schönbeck</p>\n<p>Type: music</p>\n<p>If you&#8217;re interested in arranging tunes and feel you still have a lot to learn, then come along. How do you find chords for a tune and use them to make a piece more interesting? And how do you arrange for different instruments and use them in creative ways? If you&#8217;re interested in arranging tunes then come along! It doesn&#8217;t matter whether you&#8217;re a beginner or you&#8217;ve been arranging for a while, we&#8217;ll be learning some practical tricks and trying them out together on a tune or two.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/arrangement-workshop/"
+    },
+    {
+      "id": 910,
+      "title": "Registration",
+      "type": "other",
+      "types": [
+        "other"
+      ],
+      "start": "2026-12-29T13:00:00",
+      "end": "2026-12-29T14:30:00",
+      "startUtc": "2026-12-29T12:00:00Z",
+      "endUtc": "2026-12-29T13:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Peripherie",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-peripherie/",
+      "description": "",
+      "cost": "",
+      "categories": [
+        "Registration"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/registration-2/"
+    },
+    {
+      "id": 911,
+      "title": "Música con Señas",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T14:45:00",
+      "end": "2026-12-29T16:00:00",
+      "startUtc": "2026-12-29T13:45:00Z",
+      "endUtc": "2026-12-29T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Cédric Berner, Cristóbal Araya</p>\n<p>Type: music</p>\n<p>Interested in learning to improvise music, conducting an ensemble and creating music collectively? We will learn the signs for „Ritmo con Señas“ and have a great time, improvising music and dance with these signs. All instrumentalists and singers are welcome. This workshop is primarily for beginners, but advanced learners are also welcome. This event is for you if you: want to enjoy a good time with other musicians and dancers, you are just starting to play music and want to learn how to improvise and create music in a group, experienced but want to learn how to interpret and follow signs, want to develop your understanding of rhythm, harmony and melody and want to perform in our show on the 29.12.in Epplehaus.What can you expect me as a part of the workshop? As part of the Música con Señas workshops, we will learn Ritmo con Señas signs, do improvisation exercises and improvise music together using signs. As workshop-givers, we will give participants theoretical and practical impulses for improvisation in different musical styles and ensure that all participants find a playful and low-threshold approach to collective music improvisation.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/musica-con-senas-2/"
+    },
+    {
+      "id": 912,
+      "title": "the universal language of couple dance (based on tango, salsa and lindy)",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T14:45:00",
+      "end": "2026-12-29T16:00:00",
+      "startUtc": "2026-12-29T13:45:00Z",
+      "endUtc": "2026-12-29T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: aleksej dzykowski</p>\n<p>Type: dance</p>\n<p>communication via contactpoints<br />\nconnection ( how to create the total unity )<br />\nflow ( how to share the experience of unity with the music )</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/the-universal-language-of-couple-dance-based-on-tango-salsa-and-lindy/"
+    },
+    {
+      "id": 913,
+      "title": "How does a Black-Hole work? &#8211; Astrophysics for everybody :-)",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T14:45:00",
+      "end": "2026-12-29T16:00:00",
+      "startUtc": "2026-12-29T13:45:00Z",
+      "endUtc": "2026-12-29T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: <a href=\"https://nikolai.krusenstiern.de/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Nikolai von Krusenstiern</a></p>\n<p>Type: science and music</p>\n<ul>\n<li>The constructive Forces of Nature.</li>\n<li>As easy as 1-2-3-4.</li>\n<li>Bring your instrument. We will experiment.</li>\n<li>Enjoy the beauty of our universe.</li>\n</ul>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/how-does-a-black-hole-work-astrophysics-for-everybody/"
+    },
+    {
+      "id": 914,
+      "title": "Collective Improvisations with Looper",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T14:45:00",
+      "end": "2026-12-29T16:00:00",
+      "startUtc": "2026-12-29T13:45:00Z",
+      "endUtc": "2026-12-29T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Can Güney Aksakalli</p>\n<p>Type: music</p>\n<p>In this workshop, we will explore what we can do with a looper and a groovebox to make music live, without a computer or DAW. We&#8217;ll start by looking at some simple ways to build a piece using loops, rhythms, basslines, melodies, vocals and other sounds. Then we’ll experiment together and see where the music takes us.<br />\nEveryone will also get a chance to try looping. You can use your voice, an acoustic instrument, bass, electric guitar, or any other instrument that can be connected to a looper.<br />\nYou don’t need any previous experience with looping. The idea is to play, listen to each other, experiment and discover what we can create together in the moment.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/collective-improvisations-with-looper/"
+    },
+    {
+      "id": 915,
+      "title": "Beginner Introduction to Balfolk dances",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T14:45:00",
+      "end": "2026-12-29T16:00:00",
+      "startUtc": "2026-12-29T13:45:00Z",
+      "endUtc": "2026-12-29T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Sabrina Braschke</p>\n<p>Type: dance</p>\n<p>For those who are new to Balfolk and want to learn (or refresh) some of the most common and easy dances. No experience or partner needed, just come as you are 🙂<br />\n(Can be in German or English)</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Balfolk",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/beginner-introduction-to-balfolk-dances/"
+    },
+    {
+      "id": 916,
+      "title": "Dancing and singing the rond de saint Vincent",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T16:15:00",
+      "end": "2026-12-29T17:30:00",
+      "startUtc": "2026-12-29T15:15:00Z",
+      "endUtc": "2026-12-29T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Olivier Valence</p>\n<p>Type: music and dance</p>\n<p>I teach a french song and the steps</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/dancing-and-singing-the-rond-de-saint-vincent/"
+    },
+    {
+      "id": 917,
+      "title": "Songs from Southeast Europe",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T16:15:00",
+      "end": "2026-12-29T17:30:00",
+      "startUtc": "2026-12-29T15:15:00Z",
+      "endUtc": "2026-12-29T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Lucija Maroević</p>\n<p>Type: music</p>\n<p>In this vocal workshop, we will learn songs from Southeast Europe (Croatia, Bosnia, Serbia mainly), dive into their vocal traditions and look into the diversity of the SEE region, discover various polyphonies and interesting backstories and the meanings behind the songs. The workshop will last 90 minutes and doesn’t require any previous experience as the songs will be taught by ear. The workshop will be led by musician, ethnologist, and traditional music educator Lucija Maroević.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/songs-from-southeast-europe/"
+    },
+    {
+      "id": 918,
+      "title": "Finnish tango",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T16:15:00",
+      "end": "2026-12-29T17:30:00",
+      "startUtc": "2026-12-29T15:15:00Z",
+      "endUtc": "2026-12-29T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Regin Haas</p>\n<p>Type: music</p>\n<p>We play the song Siks‘ oon mä suruinen by Toivo Kärki from Finnland</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/finnish-tango/"
+    },
+    {
+      "id": 919,
+      "title": "Tunes from Røros",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T16:15:00",
+      "end": "2026-12-29T17:30:00",
+      "startUtc": "2026-12-29T15:15:00Z",
+      "endUtc": "2026-12-29T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Jamie Huddlestone</p>\n<p>Type: music</p>\n<p>Learn to play for pols, the addictive dance from eastern Norway! We&#8217;ll take a look at a few well-known pols tunes, and maybe a ringlender too if there&#8217;s time. Suitable for instruments tuned for sharp keys, e.g. fiddle, accordion, guitar, bass.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/tunes-from-roros/"
+    },
+    {
+      "id": 920,
+      "title": "Salsa &#038; Caribbean Dance &#8211; Basic 1",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T16:15:00",
+      "end": "2026-12-29T17:30:00",
+      "startUtc": "2026-12-29T15:15:00Z",
+      "endUtc": "2026-12-29T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Francisco Alejandro Cortez Fernandez</p>\n<p>Type: dance</p>\n<p>A progressive course in salsa and Caribbean social dance, built as one session per day across the five days of Folk Marathon, not five repetitions of the same class. No experience needed, no partner<br />\nneeded. The two levels are separate workshops on separate days, join either, or both. Each session stands on its own, so dropping in on a single day works, but the sessions are ordered and taking them in sequence gives much more. Come alone or with someone: we rotate partners throughout, and the roles are not tied to gender. Anyone can lead, anyone can follow, and in the basic level you&#8217;ll try both. No special shoes needed, just something that lets you turn. Basic 1 the pulse: where the clave is, how to hear the music before moving, weight transfer and the basic step.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/salsa-caribbean-dance-basic-1/"
+    },
+    {
+      "id": 921,
+      "title": "Songs from the Iberian Peninsula",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T17:45:00",
+      "end": "2026-12-29T19:00:00",
+      "startUtc": "2026-12-29T16:45:00Z",
+      "endUtc": "2026-12-29T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Isabel Garland and Elena de las Heras Lopez</p>\n<p>Type: music</p>\n<p>A workshop with two songs (voices, instruments and percussion) from the Iberian Peninsula- one Jota from the Castilla region, and another traditional song from Portugal. ps. The Spanish song will use just voice and percussion, so feel free to bring a small drum, bell, or any object like a glass bottle that can be used to make a rhythm</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/songs-from-the-iberian-peninsula/"
+    },
+    {
+      "id": 922,
+      "title": "Polskeworkshop",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T17:45:00",
+      "end": "2026-12-29T19:00:00",
+      "startUtc": "2026-12-29T16:45:00Z",
+      "endUtc": "2026-12-29T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Katharina Bömer-Schulte, Johan Carlström</p>\n<p>Type: dance</p>\n<p>A beginner course in one of the most common swedish couple dances &#8211; polska. We will go through all the steps and turns so that you feel comfortable to dance during the folk marathon and come to Sweden during the summer to a spelmansstämma! No previous experience needed.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/polskeworkshop/"
+    },
+    {
+      "id": 923,
+      "title": "Random Tune Generator",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T17:45:00",
+      "end": "2026-12-29T19:00:00",
+      "startUtc": "2026-12-29T16:45:00Z",
+      "endUtc": "2026-12-29T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Coll Williamson</p>\n<p>Type: music</p>\n<p>Sometimes you want to learn a tune but you&#8217;re not sure what kind? Don&#8217;t worry This will be a workshop for melodic instruments as well as accompanying instruments. Types, styles and nationalities of tune will be randomly selected by the toss of a coin or by popular demand, and taught to the group by ear. Experimentation of accompaniment and harmony will also be discussed and encouraged.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/random-tune-generator/"
+    },
+    {
+      "id": 924,
+      "title": "Social and personal expression",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-29T17:45:00",
+      "end": "2026-12-29T19:00:00",
+      "startUtc": "2026-12-29T16:45:00Z",
+      "endUtc": "2026-12-29T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Jean Freri</p>\n<p>Type: dance</p>\n<p>A proposition to take time to practice our social interactions during bal : Inviting, declining, leaving a dance, being thankful, feeling&#8230;<br />\nI support experimentation with little cards giving &#8220;missions&#8221; or<br />\n&#8220;challenges&#8221; during a sort of mini bal. I lead times for sharing how<br />\nhas the experience been, and for listening to others points of views<br />\n🙂</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/social-and-personal-expression/"
+    },
+    {
+      "id": 925,
+      "title": "Registration",
+      "type": "other",
+      "types": [
+        "other"
+      ],
+      "start": "2026-12-29T19:00:00",
+      "end": "2026-12-29T20:00:00",
+      "startUtc": "2026-12-29T18:00:00Z",
+      "endUtc": "2026-12-29T19:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Peripherie",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-peripherie/",
+      "description": "",
+      "cost": "",
+      "categories": [
+        "Registration"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/registration-3/"
+    },
+    {
+      "id": 840,
+      "title": "La Valise",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T20:00:00",
+      "end": "2026-12-29T21:15:00",
+      "startUtc": "2026-12-29T19:00:00Z",
+      "endUtc": "2026-12-29T20:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>Doors open: 19:30</p>\n<p>Meet those two amazing women who sing in a variety of languages. Their famous Belgian humor and energy will recharge your batteries ! A violin completely reinventing its role, a groovy accordion, some bodypercussions and above all, two extraordinary voices that blend perfectly. On stage, they’re a one-woman cabaret act ! Come many !</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/la-valise/"
+    },
+    {
+      "id": 842,
+      "title": "Joosje",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T20:00:00",
+      "end": "2026-12-29T20:45:00",
+      "startUtc": "2026-12-29T19:00:00Z",
+      "endUtc": "2026-12-29T19:45:00Z",
+      "allDay": false,
+      "venue": "Fichte-Haus",
+      "address": "Herrenbergerstraße 40, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/fichtehaus/",
+      "description": "<p>Doors open: 19:30</p>\n<p>Collected lullabies from different cultures</p>\n<hr />\n<p>Host: Nikolai</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/joosje/"
+    },
+    {
+      "id": 844,
+      "title": "La Madeleine",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T20:00:00",
+      "end": "2026-12-29T21:00:00",
+      "startUtc": "2026-12-29T19:00:00Z",
+      "endUtc": "2026-12-29T20:00:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Doors open: 19:30</p>\n<p>Balfolk</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/la-madeleine/"
+    },
+    {
+      "id": 847,
+      "title": "Nothing Concrete",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T20:00:00",
+      "end": "2026-12-29T21:00:00",
+      "startUtc": "2026-12-29T19:00:00Z",
+      "endUtc": "2026-12-29T20:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>Doors open: 19:30</p>\n<p>original songs by a scottish songwriter and performed with his family</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/nothing-concrete/"
+    },
+    {
+      "id": 851,
+      "title": "Leonard&#8217;s Corner and friends",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T20:00:00",
+      "end": "2026-12-29T21:00:00",
+      "startUtc": "2026-12-29T19:00:00Z",
+      "endUtc": "2026-12-29T20:00:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Keller",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-keller/",
+      "description": "<p>Doors open: 19:30</p>\n<p>Songs of Leonard Cohen and folk from Portugal and Ireland</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/leonards-corner-and-friends/"
+    },
+    {
+      "id": 849,
+      "title": "Kruimeldief",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T20:30:00",
+      "end": "2026-12-29T21:30:00",
+      "startUtc": "2026-12-29T19:30:00Z",
+      "endUtc": "2026-12-29T20:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>Doors open: 20:00</p>\n<p>Newly composed Belgian-Norwegian folk music</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/kruimeldief/"
+    },
+    {
+      "id": 843,
+      "title": "Vilma Talvitie",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T21:00:00",
+      "end": "2026-12-29T22:00:00",
+      "startUtc": "2026-12-29T20:00:00Z",
+      "endUtc": "2026-12-29T21:00:00Z",
+      "allDay": false,
+      "venue": "Fichte-Haus",
+      "address": "Herrenbergerstraße 40, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/fichtehaus/",
+      "description": "<p>An immersive one-woman musical performance where voice, piano and body percussion become one.</p>\n<hr />\n<p>Host: Nikolai</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/vilma-talvitie/"
+    },
+    {
+      "id": 845,
+      "title": "Folkorn",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T21:15:00",
+      "end": "2026-12-29T22:00:00",
+      "startUtc": "2026-12-29T20:15:00Z",
+      "endUtc": "2026-12-29T21:00:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Balfolk</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/folkorn/"
+    },
+    {
+      "id": 848,
+      "title": "Always Jane",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T21:15:00",
+      "end": "2026-12-29T22:15:00",
+      "startUtc": "2026-12-29T20:15:00Z",
+      "endUtc": "2026-12-29T21:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>Always Jane is a five-headed, many-voiced, folk-and-swing treasure hunt, unearthing songs too strange, sweet, or crooked to stay in the shadows. Wrap a double bass, clarinet, guitar and cajón around tangled harmonies you get music that sways your hips, caresses your ears, and sneaks under your skin to tug at your heart.</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/always-jane/"
+    },
+    {
+      "id": 852,
+      "title": "Jamie &#038; Steffi",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T21:15:00",
+      "end": "2026-12-29T22:45:00",
+      "startUtc": "2026-12-29T20:15:00Z",
+      "endUtc": "2026-12-29T21:45:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Keller",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-keller/",
+      "description": "<p>bal folk dance</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/jamie-steffi/"
+    },
+    {
+      "id": 841,
+      "title": "Levke Liedermacherin, Tobias Hoppe",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T21:45:00",
+      "end": "2026-12-29T22:30:00",
+      "startUtc": "2026-12-29T20:45:00Z",
+      "endUtc": "2026-12-29T21:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>Levke’s music, with lyrics that are by turns contemplative and cheerful, springs from life itself, yet always finds its way back to nature.</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/levke-liedermacherin-tobias-hoppe/"
+    },
+    {
+      "id": 850,
+      "title": "Música con Señas",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T21:45:00",
+      "end": "2026-12-29T22:45:00",
+      "startUtc": "2026-12-29T20:45:00Z",
+      "endUtc": "2026-12-29T21:45:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>impro music</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/musica-con-senas/"
+    },
+    {
+      "id": 1019,
+      "title": "Late night jam (open)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2026-12-29T22:00:00",
+      "end": "2026-12-30T03:00:00",
+      "startUtc": "2026-12-29T21:00:00Z",
+      "endUtc": "2026-12-30T02:00:00Z",
+      "allDay": false,
+      "venue": "Frau Holle",
+      "address": "Haaggasse 15/2, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/frau-holle/",
+      "description": "<p>open jam</p>\n<p>End note: until 3 AM</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jam-2/"
+    },
+    {
+      "id": 846,
+      "title": "FROD to Sweden",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-29T22:15:00",
+      "end": "2026-12-29T23:00:00",
+      "startUtc": "2026-12-29T21:15:00Z",
+      "endUtc": "2026-12-29T22:00:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Swedish dances! Both wild and cozy</p>",
+      "cost": "",
+      "categories": [
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/frod-to-sweden/"
+    },
+    {
+      "id": 1018,
+      "title": "Late night jams (Full Pass only)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2026-12-29T23:30:00",
+      "end": "2026-12-30T01:30:00",
+      "startUtc": "2026-12-29T22:30:00Z",
+      "endUtc": "2026-12-30T00:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>private event &#8211; geschlossene Gesellschaft &#8211; Full Pass holders only</p>\n<p>End note: open end (provisional calendar end: 01:30)</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jams-2/"
+    },
+    {
+      "id": 926,
+      "title": "Traditional Tunisian music",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T10:00:00",
+      "end": "2026-12-30T11:15:00",
+      "startUtc": "2026-12-30T09:00:00Z",
+      "endUtc": "2026-12-30T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Hakim Guettat</p>\n<p>Type: music</p>\n<p>I wil teach a song from Tunisia and we will try to sing and play it with the ornements.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/traditional-tunisian-music/"
+    },
+    {
+      "id": 927,
+      "title": "Vocal Improvisation meets Folk songs",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T10:00:00",
+      "end": "2026-12-30T11:15:00",
+      "startUtc": "2026-12-30T09:00:00Z",
+      "endUtc": "2026-12-30T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Hilde Van Belle</p>\n<p>Type: music</p>\n<p>During this workshop, we will sing some (easy) folk songs and/or melodies and play around with those. We will learn some sign language &#8211; vocal painting &#8211; and create group improvisations.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/vocal-improvisation-meets-folk-songs/"
+    },
+    {
+      "id": 928,
+      "title": "Movement of the Body , Yoga and Visualisation",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T10:00:00",
+      "end": "2026-12-30T11:15:00",
+      "startUtc": "2026-12-30T09:00:00Z",
+      "endUtc": "2026-12-30T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Outdoor",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-outdoor/",
+      "description": "<p>With: Susanne Wander</p>\n<p>Type: movement, yoga and visualisation</p>\n<p>Movement of the Body  , Yoga and Visualisation<br />\nIn Standing Most probably outdoor<br />\nMorning<br />\nWarm and comfortable clothes recommended</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/movement-of-the-body-yoga-and-visualisation/"
+    },
+    {
+      "id": 929,
+      "title": "Human Connection Is the New Gold: The Superpower of Folk Music: How to Create Sustainable Musical Communities",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T10:00:00",
+      "end": "2026-12-30T11:15:00",
+      "startUtc": "2026-12-30T09:00:00Z",
+      "endUtc": "2026-12-30T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Kathryn Döhner</p>\n<p>What if one of the most valuable skills of the future is something folk musicians already have? Through tunes, songs and shared music-making, we can create spaces where people feel welcome, connected and free to participate. In this workshop, we&#8217;ll explore how to turn musical gatherings into thriving communities, how to make people feel they belong, and how these communities can create new opportunities for musicians. You&#8217;ll leave with practical ideas and an action plan to start something of your own. Founder of Folklang Tübingen, Fiddle Ensemble Tübingen, Kulturbahnhof Leisnig, Co-founder of Ethno Germany and Ethno Bahia</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/human-connection-is-the-new-gold-the-superpower-of-folk-music-how-to-create-sustainable-musical-communities/"
+    },
+    {
+      "id": 930,
+      "title": "Mindfulness and community",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T10:00:00",
+      "end": "2026-12-30T11:15:00",
+      "startUtc": "2026-12-30T09:00:00Z",
+      "endUtc": "2026-12-30T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Susanne Hübel</p>\n<p>Type: music</p>\n<p>We are invited to calm ourselves through walking and sitting meditation, simple songs and mindful sharing</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/mindfulness-and-community/"
+    },
+    {
+      "id": 931,
+      "title": "Scottish Country Dance",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T10:00:00",
+      "end": "2026-12-30T11:15:00",
+      "startUtc": "2026-12-30T09:00:00Z",
+      "endUtc": "2026-12-30T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: David Millar Hart</p>\n<p>Type: dance</p>\n<p>An intro to Scotland&#8217;s set dancing tradition. They can get pretty complicated, but I&#8217;ll try to keep it beginner-friendly.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/scottish-country-dance/"
+    },
+    {
+      "id": 932,
+      "title": "Tunes from southern Sweden",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T11:30:00",
+      "end": "2026-12-30T12:45:00",
+      "startUtc": "2026-12-30T10:30:00Z",
+      "endUtc": "2026-12-30T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Frida Söderström</p>\n<p>Type: music</p>\n<p>Learn 1-2 traditional Swedish tunes (any instrument). Advanced</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/tunes-from-southern-sweden/"
+    },
+    {
+      "id": 933,
+      "title": "Guqin and Xiao: From Chinese Literati Music to Playing Together",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T11:30:00",
+      "end": "2026-12-30T12:45:00",
+      "startUtc": "2026-12-30T10:30:00Z",
+      "endUtc": "2026-12-30T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: David Torrejon, Qian Luo, Yahui Sun</p>\n<p>Type: music</p>\n<p>Qian Luo and Yahui Sun invite you to discover traditional Chinese music. They are two Chinese guqin and xiao players. In this workshop we will meet the guqin and the xiao (bamboo flute), look at how this music is written and organized, and learn a song by ear to play and sing together. The music is melodic, and David will adapt it so that harmonic instruments can join. All levels. No experience is needed. Singers and players of any instrument are welcome.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/guqin-and-xiao-from-chinese-literati-music-to-playing-together/"
+    },
+    {
+      "id": 934,
+      "title": "Awareness FM &#8211; interest group",
+      "type": "other",
+      "types": [
+        "workshop",
+        "other"
+      ],
+      "start": "2026-12-30T11:30:00",
+      "end": "2026-12-30T12:45:00",
+      "startUtc": "2026-12-30T10:30:00Z",
+      "endUtc": "2026-12-30T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: FM-Tü Team</p>\n<p>Open discussion rounds about awareness concept/toolkits/&#8221;howtos&#8221; during Folk Marathon</p>",
+      "cost": "",
+      "categories": [
+        "Gathering",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/awareness-fm-interest-group-2/"
+    },
+    {
+      "id": 935,
+      "title": "Song-writing: compose from your own musical background. (part 1)",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T11:30:00",
+      "end": "2026-12-30T12:45:00",
+      "startUtc": "2026-12-30T10:30:00Z",
+      "endUtc": "2026-12-30T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Manuel Rosales</p>\n<p>Type: music</p>\n<p>The aim of the workshop is that by the end of the two 90 minute sessions (30.12 &amp; 02.01) you will leave with a new song, or a work in progress, as well as a tool-kit of possible starting points to continue developing their songwriting practice.<br />\nDuring the first session, we will explore different ways of initiating a song, using elements such as melody, harmony, rhythm, and poetry as possible starting points.<br />\nYou will be given the task of writing a song, or developing a work in progress, to bring to the second session.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/song-writing-compose-from-your-own-musical-background-part-1/"
+    },
+    {
+      "id": 936,
+      "title": "Finding a shared heartbeat in the improvised slängpolska dance",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T11:30:00",
+      "end": "2026-12-30T12:45:00",
+      "startUtc": "2026-12-30T10:30:00Z",
+      "endUtc": "2026-12-30T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Eszter Mitro</p>\n<p>Type: dance</p>\n<p>Slängpolska is a swedish dance, traditionally danced in three walked on all the beats. Those are the only rules. We will play with exchanging leader/follower roles, not deciding who leads but practicing being attentive with our bodies. We might touch into subjects of contact improvisation! Welcome as you are, no previous knowledge required</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/finding-a-shared-heartbeat-in-the-improvised-slangpolska-dance/"
+    },
+    {
+      "id": 937,
+      "title": "Govend &#8211; Kurdish folk dance",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T14:45:00",
+      "end": "2026-12-30T16:00:00",
+      "startUtc": "2026-12-30T13:45:00Z",
+      "endUtc": "2026-12-30T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Bahzad Sulaiman and Özgür Ataş</p>\n<p>Type: dance</p>\n<p>Kurdish dance is not just a physical performance, but a collective practice that embodies solidarity and unity through intertwined hands. This workshop invites participants to experience the vibrant tradition of Kurdish folk dance, a communal art deeply rooted in rhythm, music, and shared expression.<br />\nNo previous dance experience is required everyone is welcome to join, move, and enjoy at their own pace. Guided by simple step patterns, participants will learn the basics of traditional line dances such as Govend, performed by holding hands or linking arms in a circle.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/govend-kurdish-folk-dance/"
+    },
+    {
+      "id": 938,
+      "title": "Variations for Scottish, Chapelloise and Jig Dancing",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T14:45:00",
+      "end": "2026-12-30T16:00:00",
+      "startUtc": "2026-12-30T13:45:00Z",
+      "endUtc": "2026-12-30T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Dorian Kannemann</p>\n<p>Type: dance</p>\n<p>Common figure variations for Scottish, Chapelloise and Jig. No partner needed, no prior experience needed</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/variations-for-scottish-chapelloise-and-jig-dancing/"
+    },
+    {
+      "id": 939,
+      "title": "Tunes from the Orkney Islands, Scotland",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T14:45:00",
+      "end": "2026-12-30T16:00:00",
+      "startUtc": "2026-12-30T13:45:00Z",
+      "endUtc": "2026-12-30T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Helen Le-Mar, Lewis Williamson</p>\n<p>Type: music</p>\n<p>Learn a couple of fun tunes from the Orkney Islands in the far north of Scotland with Helen (flute) and Lewis (fiddle). Tunes will be taught by ear.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/tunes-from-the-orkney-islands-scotland/"
+    },
+    {
+      "id": 940,
+      "title": "Circle Singing",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T14:45:00",
+      "end": "2026-12-30T16:00:00",
+      "startUtc": "2026-12-30T13:45:00Z",
+      "endUtc": "2026-12-30T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Cédric Berner</p>\n<p>Type: music</p>\n<p>I&#8217;ll show you some methods and games to enable YOU to try out Circle Singing!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/circle-singing/"
+    },
+    {
+      "id": 941,
+      "title": "Tammurriata",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T14:45:00",
+      "end": "2026-12-30T16:00:00",
+      "startUtc": "2026-12-30T13:45:00Z",
+      "endUtc": "2026-12-30T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Antonio Saporito</p>\n<p>Type: music and dance</p>\n<p>An interactive workshop exploring **Tammurriata**, a traditional music and dance practice from Southern Italy. Through collective percussion, singing, movement and rhythm, participants discovered the cultural roots of this popular tradition. Based on a non-formal and participatory approach, the workshop encouraged intercultural dialogue, collective expression and connection between people from different backgrounds, transforming traditional music into a shared experience of creativity and community.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/tammurriata/"
+    },
+    {
+      "id": 942,
+      "title": "Brazilian Dances!",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T16:15:00",
+      "end": "2026-12-30T17:30:00",
+      "startUtc": "2026-12-30T15:15:00Z",
+      "endUtc": "2026-12-30T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Angélica Duarte Topfstedt</p>\n<p>Type: dance</p>\n<p>We gonna learn tradicional brazilian dances such as Coco, Ciranda, e Forro 🙂</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/brazilian-dances/"
+    },
+    {
+      "id": 943,
+      "title": "Song from India",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T16:15:00",
+      "end": "2026-12-30T17:30:00",
+      "startUtc": "2026-12-30T15:15:00Z",
+      "endUtc": "2026-12-30T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Ankita Chettri</p>\n<p>Type: music</p>\n<p>Teaching song from India</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/song-from-india/"
+    },
+    {
+      "id": 944,
+      "title": "HypoMixoDoridodo: A Story behind &#8220;Modes&#8221;",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T16:15:00",
+      "end": "2026-12-30T17:30:00",
+      "startUtc": "2026-12-30T15:15:00Z",
+      "endUtc": "2026-12-30T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Gabriel Harmsen</p>\n<p>Type: music</p>\n<p>Many folk (and jazz) tunes in western Europe and beyond are labeled with &#8220;church&#8221; modes such as Dorian or Mixolydian. However, a &#8220;Dorian&#8221; mode in sacred music sounds nowhere near that minor mode with a major 6th&#8230; What happened? In this workshop on music theory we explore the origins of modal categories from the antique tetrachords to the hexachords of plain chant to better understand why we use these terms and how our use is in fact more modern than one might think&#8230;</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/hypomixodoridodo-a-story-behind-modes/"
+    },
+    {
+      "id": 945,
+      "title": "Salsa &#038; Caribbean Dance &#8211; Basic 2",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T16:15:00",
+      "end": "2026-12-30T17:30:00",
+      "startUtc": "2026-12-30T15:15:00Z",
+      "endUtc": "2026-12-30T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Francisco Alejandro Cortez Fernandez</p>\n<p>Type: dance</p>\n<p>Basic 2:  dancing with someone: lead and follow as a conversation rather than instructions, turns, the cross-body lead, changing partners.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/salsa-caribbean-dance-basic-2/"
+    },
+    {
+      "id": 946,
+      "title": "Belgian Mazurka&#8217;s",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T17:45:00",
+      "end": "2026-12-30T19:00:00",
+      "startUtc": "2026-12-30T16:45:00Z",
+      "endUtc": "2026-12-30T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Jonas Malfliet</p>\n<p>Type: music</p>\n<p>I&#8217;ll teach some lesser known mazurka&#8217;s, for those late, sweet hours of the night when they keep on requesting one last dance: Rive des Reves and A Toi.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/belgian-mazurkas/"
+    },
+    {
+      "id": 947,
+      "title": "Singing technique for beginners",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T17:45:00",
+      "end": "2026-12-30T19:00:00",
+      "startUtc": "2026-12-30T16:45:00Z",
+      "endUtc": "2026-12-30T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Melanie Kirch</p>\n<p>Type: music</p>\n<p>The voice is like an instrument and in this workshop I would like to introduce beginners to the different aspects of this instrument- you will learn for instance how to use the breathe, what parts of the body are included in singing and how to adjust the tune when you are singing. Everybody can learn to sing!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/singing-technique-for-beginners/"
+    },
+    {
+      "id": 948,
+      "title": "Portuguese Tune",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T17:45:00",
+      "end": "2026-12-30T19:00:00",
+      "startUtc": "2026-12-30T16:45:00Z",
+      "endUtc": "2026-12-30T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: João Daniel Oliveira Vicente</p>\n<p>Type: music</p>\n<p>I would like to teach a portuguese tune from Azores</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/portuguese-tune/"
+    },
+    {
+      "id": 949,
+      "title": "Respect to silence",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-30T17:45:00",
+      "end": "2026-12-30T19:00:00",
+      "startUtc": "2026-12-30T16:45:00Z",
+      "endUtc": "2026-12-30T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Martin Honek</p>\n<p>Type: dance</p>\n<p>Sometimes, the music contains a lot. Other times, it does not. Let&#8217;s go through some tools for dancing through the slow, calm or silent places in the music. We&#8217;ll practice on couple dances, like scottish, waltz and mazurka.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/respect-to-silence/"
+    },
+    {
+      "id": 853,
+      "title": "Simi",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T20:00:00",
+      "end": "2026-12-30T20:30:00",
+      "startUtc": "2026-12-30T19:00:00Z",
+      "endUtc": "2026-12-30T19:30:00Z",
+      "allDay": false,
+      "venue": "Club Voltaire",
+      "address": "Haaggasse 26b, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/club-voltaire/",
+      "description": "<p>Doors open: 19:30</p>\n<p>Simi Barazi – Eine Stimme zwischen den Kulturen, Sängerin mit syrischen und tschechischen Wurzeln</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/simi/"
+    },
+    {
+      "id": 862,
+      "title": "Jeroen Laureyssens",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T20:00:00",
+      "end": "2026-12-30T21:00:00",
+      "startUtc": "2026-12-30T19:00:00Z",
+      "endUtc": "2026-12-30T20:00:00Z",
+      "allDay": false,
+      "venue": "Fichte-Haus",
+      "address": "Herrenbergerstraße 40, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/fichtehaus/",
+      "description": "<p>Doors open: 19:30</p>\n<p>Bal folk / Nordic dance</p>\n<hr />\n<p>Host: Nikolai</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/jeroen-laureyssens/"
+    },
+    {
+      "id": 856,
+      "title": "Ladrões de Limões",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T20:30:00",
+      "end": "2026-12-30T21:30:00",
+      "startUtc": "2026-12-30T19:30:00Z",
+      "endUtc": "2026-12-30T20:30:00Z",
+      "allDay": false,
+      "venue": "Blauer Salon",
+      "address": "Münzgasse 13, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blauer-salon/",
+      "description": "<p>Doors open: 20:00</p>\n<p>Music of love and suffering in portuguese, russian and other languages</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/ladroes-de-limoes/"
+    },
+    {
+      "id": 859,
+      "title": "Duo Fungo",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T20:30:00",
+      "end": "2026-12-30T21:15:00",
+      "startUtc": "2026-12-30T19:30:00Z",
+      "endUtc": "2026-12-30T20:15:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Doors open: 20:00</p>\n<p>balfolk duo violin and piano/bouzouki</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/duo-fungo/"
+    },
+    {
+      "id": 866,
+      "title": "Claire Hiegel Duo",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T20:30:00",
+      "end": "2026-12-30T21:30:00",
+      "startUtc": "2026-12-30T19:30:00Z",
+      "endUtc": "2026-12-30T20:30:00Z",
+      "allDay": false,
+      "venue": "Genussart",
+      "address": "Eisenbahnstraße 1, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/genussart/",
+      "description": "<p>Doors open: 20:00</p>\n<p>Chanson folk intimist concert</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/claire-hiegel-duo/"
+    },
+    {
+      "id": 854,
+      "title": "Tante Friedl",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T20:45:00",
+      "end": "2026-12-30T21:45:00",
+      "startUtc": "2026-12-30T19:45:00Z",
+      "endUtc": "2026-12-30T20:45:00Z",
+      "allDay": false,
+      "venue": "Club Voltaire",
+      "address": "Haaggasse 26b, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/club-voltaire/",
+      "description": "<p>Folk and Roots music from Europe and North America</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/tante-friedl/"
+    },
+    {
+      "id": 863,
+      "title": "Hilde invites",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T21:00:00",
+      "end": "2026-12-30T22:00:00",
+      "startUtc": "2026-12-30T20:00:00Z",
+      "endUtc": "2026-12-30T21:00:00Z",
+      "allDay": false,
+      "venue": "Fichte-Haus",
+      "address": "Herrenbergerstraße 40, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/fichtehaus/",
+      "description": "<p>Singer-songwriter / balfolk in Flemish with a twist</p>\n<hr />\n<p>Host: Nikolai</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/hilde-invites/"
+    },
+    {
+      "id": 864,
+      "title": "David",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T21:00:00",
+      "end": "2026-12-30T21:30:00",
+      "startUtc": "2026-12-30T20:00:00Z",
+      "endUtc": "2026-12-30T20:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>Doors open: 20:30</p>\n<p>eigene Lieder auf Akkordeion</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/david/"
+    },
+    {
+      "id": 860,
+      "title": "Milan invites",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T21:30:00",
+      "end": "2026-12-30T22:30:00",
+      "startUtc": "2026-12-30T20:30:00Z",
+      "endUtc": "2026-12-30T21:30:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>groovy folk for dancing</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/milan-invites/"
+    },
+    {
+      "id": 857,
+      "title": "Antonio Saporito",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T21:45:00",
+      "end": "2026-12-30T22:30:00",
+      "startUtc": "2026-12-30T20:45:00Z",
+      "endUtc": "2026-12-30T21:30:00Z",
+      "allDay": false,
+      "venue": "Blauer Salon",
+      "address": "Münzgasse 13, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blauer-salon/",
+      "description": "<p>Mediterrenean song writing</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/antonio-saporito/"
+    },
+    {
+      "id": 865,
+      "title": "Les Chançards",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T21:45:00",
+      "end": "2026-12-30T22:45:00",
+      "startUtc": "2026-12-30T20:45:00Z",
+      "endUtc": "2026-12-30T21:45:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>full-on forró dance party</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/les-chancards/"
+    },
+    {
+      "id": 867,
+      "title": "Esther Aleida &#038; friends",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T21:45:00",
+      "end": "2026-12-30T22:45:00",
+      "startUtc": "2026-12-30T20:45:00Z",
+      "endUtc": "2026-12-30T21:45:00Z",
+      "allDay": false,
+      "venue": "Genussart",
+      "address": "Eisenbahnstraße 1, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/genussart/",
+      "description": "<p>folk singer-songwriter, world music fusion</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/esther-aleida-friends/"
+    },
+    {
+      "id": 855,
+      "title": "Koiro",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T22:00:00",
+      "end": "2026-12-30T23:00:00",
+      "startUtc": "2026-12-30T21:00:00Z",
+      "endUtc": "2026-12-30T22:00:00Z",
+      "allDay": false,
+      "venue": "Club Voltaire",
+      "address": "Haaggasse 26b, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/club-voltaire/",
+      "description": "<p>Scenic and sonic journey through Brazilian, Argentine and Andean landscapes</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/koiro/"
+    },
+    {
+      "id": 1021,
+      "title": "Late night jam (open)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2026-12-30T22:00:00",
+      "end": "2026-12-31T03:00:00",
+      "startUtc": "2026-12-30T21:00:00Z",
+      "endUtc": "2026-12-31T02:00:00Z",
+      "allDay": false,
+      "venue": "Frau Holle",
+      "address": "Haaggasse 15/2, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/frau-holle/",
+      "description": "<p>open jam</p>\n<p>End note: until 3 AM</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jam-3/"
+    },
+    {
+      "id": 858,
+      "title": "Lyckliga",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T22:45:00",
+      "end": "2026-12-30T23:45:00",
+      "startUtc": "2026-12-30T21:45:00Z",
+      "endUtc": "2026-12-30T22:45:00Z",
+      "allDay": false,
+      "venue": "Blauer Salon",
+      "address": "Münzgasse 13, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blauer-salon/",
+      "description": "<p>.. .. ..</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/lyckliga/"
+    },
+    {
+      "id": 861,
+      "title": "Pieds de Biche",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T22:45:00",
+      "end": "2026-12-31T00:00:00",
+      "startUtc": "2026-12-30T21:45:00Z",
+      "endUtc": "2026-12-30T23:00:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Folk dances from all over France</p>",
+      "cost": "",
+      "categories": [
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/pieds-de-biche/"
+    },
+    {
+      "id": 868,
+      "title": "Andreas Juhani",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-30T23:00:00",
+      "end": "2026-12-30T23:40:00",
+      "startUtc": "2026-12-30T22:00:00Z",
+      "endUtc": "2026-12-30T22:40:00Z",
+      "allDay": false,
+      "venue": "Genussart",
+      "address": "Eisenbahnstraße 1, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/genussart/",
+      "description": "<p>calm, atmospheric, intimate listening concert</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/andreas-juhani/"
+    },
+    {
+      "id": 1020,
+      "title": "Late night jams (Full Pass only)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2026-12-30T23:30:00",
+      "end": "2026-12-31T01:30:00",
+      "startUtc": "2026-12-30T22:30:00Z",
+      "endUtc": "2026-12-31T00:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>private event &#8211; geschlossene Gesellschaft &#8211; Full Pass holders only</p>\n<p>End note: open end (provisional calendar end: 01:30)</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jams-3/"
+    },
+    {
+      "id": 950,
+      "title": "Danish ballad singing and dancing",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T10:00:00",
+      "end": "2026-12-31T11:15:00",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Amalie Malmgren Asmild</p>\n<p>Type: music and dance</p>\n<p>The ballad singing is a vocal tradition with dance. We will dance and sing the call-response songs together, learn different steps and songs as we connect through voices and dance.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/danish-ballad-singing-and-dancing/"
+    },
+    {
+      "id": 951,
+      "title": "Singing a Portuguese Song",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T10:00:00",
+      "end": "2026-12-31T11:15:00",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Martinha Rio</p>\n<p>Type: music</p>\n<p>Here we are again! And again we&#8217;ll go to Portugal, to find the songs that tell so many stories. There&#8217;s many reasons why people sing: working songs, lullaby, gossiping, revolutions&#8230; In Portugal there&#8217;s all of them, and more. We&#8217;ll bring you one or two polyphonic songs to learn, get in a trance and enjoy. See you there 🙂</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/singing-a-portuguese-song/"
+    },
+    {
+      "id": 952,
+      "title": "Pilates flow and relaxation",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T10:00:00",
+      "end": "2026-12-31T11:15:00",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Fanny Vadjaraganian</p>\n<p>Type: pilates exercises</p>\n<p>I will guide you through some pilates exercises to stretch and strengthen our bodies after a lot of dance and music ! Focus on back, abs, legs and upper body release.  Then I will share with you my favourite breathing and relaxation techniques. You will feel centered, gently energized and present.<br />\nOK if you have physical/articulation issues, just let me know to adapt for you.<br />\nGrab only a mat (if possible), a big towel, a scarf and a small cushion. Bring flexible and comfortable clothing.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/pilates-flow-and-relaxation/"
+    },
+    {
+      "id": 953,
+      "title": "Spontaneous Choir",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T10:00:00",
+      "end": "2026-12-31T11:15:00",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Hannah Staab</p>\n<p>Type: music</p>\n<p>With no judgment and no sheet music, we enter a mindful and safe space for singing. Somewhere between a choir and a traditional singing circle we sing together a cappella. We learn little rounds and harmonized songs, approached with cultural sensitivity &#8211; a colorful mix of songs from around the world!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/spontaneous-choir/"
+    },
+    {
+      "id": 954,
+      "title": "Balfolk: Smooth turning in Waltz",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T10:00:00",
+      "end": "2026-12-31T11:15:00",
+      "startUtc": "2026-12-31T09:00:00Z",
+      "endUtc": "2026-12-31T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Ulli Richard</p>\n<p>Type: dance</p>\n<p>We will mainly focus on the constant turning movement in three times waltz. Through various exercises we work on moving fluidly across the dance floor. If there is time left, we will also apply the concept to 5-times waltz and polka.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Balfolk",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/balfolk-smooth-turning-in-waltz/"
+    },
+    {
+      "id": 955,
+      "title": "Syrian Tune",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T11:30:00",
+      "end": "2026-12-31T12:45:00",
+      "startUtc": "2026-12-31T10:30:00Z",
+      "endUtc": "2026-12-31T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Mohamad Karzon</p>\n<p>Type: music</p>\n<p>In this workshop, we will learn a traditional tune (actually a song) from Aleppo, Syria, focusing on its melody and phrasing.<br />\nNo prior knowledge of Arabic music or language is required.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/syrian-tune/"
+    },
+    {
+      "id": 956,
+      "title": "Brazilian Ciranda",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T11:30:00",
+      "end": "2026-12-31T12:45:00",
+      "startUtc": "2026-12-31T10:30:00Z",
+      "endUtc": "2026-12-31T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Stephanie Kobori</p>\n<p>Type: music</p>\n<p>Ciranda is a traditional circle-dance and music of the Northeast of Brazil, from the coast region of Pernambuco and Paraíba. In this workshop you will learn the basic groove of the Ciranda and two songs. Welcome to all instruments, singers and enthusiasts (you are welcome to sing along, even if you don&#8217;t consider yourself a singer).</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/brazilian-ciranda/"
+    },
+    {
+      "id": 957,
+      "title": "Awareness FM &#8211; interest group",
+      "type": "other",
+      "types": [
+        "workshop",
+        "other"
+      ],
+      "start": "2026-12-31T11:30:00",
+      "end": "2026-12-31T12:45:00",
+      "startUtc": "2026-12-31T10:30:00Z",
+      "endUtc": "2026-12-31T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: FM-Tü Team</p>\n<p>Open discussion rounds about awareness concept/toolkits/&#8221;howtos&#8221; during Folk Marathon</p>",
+      "cost": "",
+      "categories": [
+        "Gathering",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/awareness-fm-interest-group-3/"
+    },
+    {
+      "id": 958,
+      "title": "Tune learning",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T11:30:00",
+      "end": "2026-12-31T12:45:00",
+      "startUtc": "2026-12-31T10:30:00Z",
+      "endUtc": "2026-12-31T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Ria Toplak</p>\n<p>Type: music</p>\n<p>We will learn an old school Bluegrass tune by ear and will use it as a basis for Improvisation and jamming together in the Style of early Jazz. It is an Instrumental so it&#8217;s suitable for any kinds of Instruments. I myself play the accordion.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/tune-learning/"
+    },
+    {
+      "id": 959,
+      "title": "Introduction to Modern Contra Dancing",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T11:30:00",
+      "end": "2026-12-31T12:45:00",
+      "startUtc": "2026-12-31T10:30:00Z",
+      "endUtc": "2026-12-31T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Konrad Przybycien</p>\n<p>Type: dance</p>\n<p>Discover the lively, flowing style of American contra dancing in this beginner-friendly workshop. Learn basic formations, movements and figures, enjoy energising music and dance with many different people. Gain the confidence to join a contra dance at your next folk dance festival. No previous experience or dance partner needed!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/introduction-to-modern-contra-dancing/"
+    },
+    {
+      "id": 960,
+      "title": "Swedish folk tunes",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T14:45:00",
+      "end": "2026-12-31T16:00:00",
+      "startUtc": "2026-12-31T13:45:00Z",
+      "endUtc": "2026-12-31T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Petra Alice Nordin</p>\n<p>Type: music</p>\n<p>A 45 min workshop teaching a few Swedish folk tunes for melody and chord instruments</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/swedish-folk-tunes/"
+    },
+    {
+      "id": 961,
+      "title": "Inventing and testing new dances of the future",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T14:45:00",
+      "end": "2026-12-31T16:00:00",
+      "startUtc": "2026-12-31T13:45:00Z",
+      "endUtc": "2026-12-31T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Antton Curutchet</p>\n<p>Type: dance</p>\n<p>How were traditional dances born ? Who invented the steps we dance nowadays ?<br />\nThe goal of this workshop is absolutely not to reply to these questions, but to have fun building new dances even if they probably won&#8217;t survive generations.<br />\nYou can come with step ideas, we will try them with the participants, and make full dances together.<br />\nMusicians are welcome to invent tunes that would fit the dance requirements, or inspire some steps.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/inventing-and-testing-new-dances-of-the-future/"
+    },
+    {
+      "id": 962,
+      "title": "Kobranie",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T14:45:00",
+      "end": "2026-12-31T16:00:00",
+      "startUtc": "2026-12-31T13:45:00Z",
+      "endUtc": "2026-12-31T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Joosje Holstein</p>\n<p>Type: music</p>\n<p>Kobranie is a sign language for guided collective improvisation. It is inspired by Cobra &#8211; a piece from the 1980s by John Zorn for improvisors &#8211; and further developed by teachers of the Conservatory of Utrecht &#8211; where I study. Kobranie uses musical loops as building blocks to create collective instant compositions. Because these building blocks are as complex or simple as you want to make them, musicians of all levels are welcome to this workshop! Also if you have no experience with improvisation. If you can, bring an instrument (even if you barely play it). Voice, of course, can also be considered an instrument 🙂</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/kobranie/"
+    },
+    {
+      "id": 963,
+      "title": "Traditional Russian Music",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T14:45:00",
+      "end": "2026-12-31T16:00:00",
+      "startUtc": "2026-12-31T13:45:00Z",
+      "endUtc": "2026-12-31T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Evgeniia Tarovatova</p>\n<p>Type: music</p>\n<p>I will teach a few traditional Russian and Cossacs songs</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/traditional-russian-music/"
+    },
+    {
+      "id": 964,
+      "title": "Rondeaux, dances from Gascony (Southwest of France)",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T14:45:00",
+      "end": "2026-12-31T16:00:00",
+      "startUtc": "2026-12-31T13:45:00Z",
+      "endUtc": "2026-12-31T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Laurent Wiking</p>\n<p>Type: dance</p>\n<p>Come and let&#8217;s dance Rondeaux, traditional dances from Gascony!<br />\nIn this short workshop we&#8217;ll cover rondeau&#8217;s musicality, its main forms, steps and tricks. From beginners to advanced dancers, all dancers are welcome!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/rondeaux-dances-from-gascony-southwest-of-france/"
+    },
+    {
+      "id": 965,
+      "title": "Bohemian Polka (Böhmische Blasmusik)",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T16:15:00",
+      "end": "2026-12-31T17:30:00",
+      "startUtc": "2026-12-31T15:15:00Z",
+      "endUtc": "2026-12-31T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Frederik Iggena</p>\n<p>Type: music</p>\n<p>I will teach you a German Polka in Bohemian style from Egerland region.</p>\n<p>For singers and instrumentalists.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/bohemian-polka-bohmische-blasmusik/"
+    },
+    {
+      "id": 966,
+      "title": "Finnish song &#8220;Varpunen jouluaamuna&#8221;",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T16:15:00",
+      "end": "2026-12-31T17:30:00",
+      "startUtc": "2026-12-31T15:15:00Z",
+      "endUtc": "2026-12-31T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Andreas Juhani Kühn</p>\n<p>Type: music</p>\n<p>We will learn the traditional Finnish Christmas song &#8220;Varpunen jouluaamuna&#8221;, which has a beautiful melancholic melody and has a great winter feeling to it.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/finnish-song-varpunen-jouluaamuna/"
+    },
+    {
+      "id": 967,
+      "title": "DADGAD-Guitar Strumming Workshop",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T16:15:00",
+      "end": "2026-12-31T17:30:00",
+      "startUtc": "2026-12-31T15:15:00Z",
+      "endUtc": "2026-12-31T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Isaac Friesen</p>\n<p>Type: music</p>\n<p>A strummed guitar can bring harmony and, just as importantly, rhythm to a session, even in the absence of a drum. In this workshop we&#8217;ll look at basic DADGAD chords and strumming techniques for accompanying reels and jigs, but the patterns are useful for other types of tunes as well. No prior experience needed – just bring a guitar.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/dadgad-guitar-strumming-workshop/"
+    },
+    {
+      "id": 968,
+      "title": "British rebel folk music",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T16:15:00",
+      "end": "2026-12-31T17:30:00",
+      "startUtc": "2026-12-31T15:15:00Z",
+      "endUtc": "2026-12-31T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Christopher Glanville Doherty</p>\n<p>Type: music</p>\n<p>Three songs, one from the sixteenth century, another from the seventeenth and the last one contemporary. All with a common theme..apart from the beautiful that they are.. so introduce people to some beautiful music&#8230;it is also a reflection on the meaning of the word &#8220;folk&#8221; and even more than that, a reflection upon how to live our lives. This workshop is not about teaching anyone to sing; it is just to for listening to the songs and talking about it the lyrics and the history behind them</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/british-rebel-folk-music/"
+    },
+    {
+      "id": 969,
+      "title": "Salsa &#038; Caribbean Dance &#8211; Basic 3",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T16:15:00",
+      "end": "2026-12-31T17:30:00",
+      "startUtc": "2026-12-31T15:15:00Z",
+      "endUtc": "2026-12-31T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Francisco Alejandro Cortez Fernandez</p>\n<p>Type: dance</p>\n<p>Basic 3:  putting it together: dancing a full song, plus an introduction to rueda de casino, the Cuban circle form where a caller moves the whole group through figures together.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/salsa-caribbean-dance-basic-3/"
+    },
+    {
+      "id": 970,
+      "title": "Danish folk dance bangers!",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T17:45:00",
+      "end": "2026-12-31T19:00:00",
+      "startUtc": "2026-12-31T16:45:00Z",
+      "endUtc": "2026-12-31T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Andreas Malmgren Asmild</p>\n<p>Type: dance</p>\n<p>Get ready for a dance workshop in some of the most popular danish community folk dances with live music! Where gonna get warm and have fun! You need no experience beforehand!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/danish-folk-dance-bangers/"
+    },
+    {
+      "id": 971,
+      "title": "Filthy Hard Fiddle Bangers",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T17:45:00",
+      "end": "2026-12-31T19:00:00",
+      "startUtc": "2026-12-31T16:45:00Z",
+      "endUtc": "2026-12-31T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Paul Sinclair</p>\n<p>Type: music</p>\n<p>Come learn some tricky but excellent fiddle tunes from Scotland and the world! All instruments welcome!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/filthy-hard-fiddle-bangers/"
+    },
+    {
+      "id": 972,
+      "title": "Songs from Scotland",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T17:45:00",
+      "end": "2026-12-31T19:00:00",
+      "startUtc": "2026-12-31T16:45:00Z",
+      "endUtc": "2026-12-31T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Rachel Groves</p>\n<p>Type: music</p>\n<p>We&#8217;ll learn one or two traditional or contemporary Scottish folk songs, and perhaps some second voices 🙂</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/songs-from-scotland/"
+    },
+    {
+      "id": 973,
+      "title": "Swedish folk songs",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T17:45:00",
+      "end": "2026-12-31T19:00:00",
+      "startUtc": "2026-12-31T16:45:00Z",
+      "endUtc": "2026-12-31T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Johan Carlström</p>\n<p>Type: music</p>\n<p>Singing workshop:<br />\nLearn to sing one or two swedish folk songs with 2-3 voices. At least one of them will be a trall (song that is suitable for dancing, with very basic lyrics).</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/swedish-folk-songs/"
+    },
+    {
+      "id": 974,
+      "title": "Bulerías dancing",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2026-12-31T17:45:00",
+      "end": "2026-12-31T19:00:00",
+      "startUtc": "2026-12-31T16:45:00Z",
+      "endUtc": "2026-12-31T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Ariadna Barroso</p>\n<p>Type: dance</p>\n<p>Bulerías is one flamenco rhythm that uses to be dance at parties inside a circle.<br />\nThe idea is to get into the rhythm through some basic steps : warm up moving and getting our flamenco bodies and actitudes. Then we will see some structure/choreography to dance a pataíta.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/bulerias-dancing/"
+    },
+    {
+      "id": 869,
+      "title": "Chou Chou Ramblers",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-31T21:00:00",
+      "end": "2026-12-31T21:45:00",
+      "startUtc": "2026-12-31T20:00:00Z",
+      "endUtc": "2026-12-31T20:45:00Z",
+      "allDay": false,
+      "venue": "Japengo",
+      "address": "Schaffhausenstraße 113, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/japengo/",
+      "description": "<p>Doors open: 20:30</p>\n<p>New Orleans vibes rambling all around</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/chou-chou-ramblers/"
+    },
+    {
+      "id": 870,
+      "title": "GIAL feat DJ Aksakalli",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-31T22:15:00",
+      "end": "2026-12-31T23:15:00",
+      "startUtc": "2026-12-31T21:15:00Z",
+      "endUtc": "2026-12-31T22:15:00Z",
+      "allDay": false,
+      "venue": "Japengo",
+      "address": "Schaffhausenstraße 113, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/japengo/",
+      "description": "<p>Blanche Oguey, Alexa Gödde (Lexi Farina), Ofer Löwinger, Can G A  and maybe more guests.</p>",
+      "cost": "",
+      "categories": [
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/gial-feat-dj-aksakalli/"
+    },
+    {
+      "id": 871,
+      "title": "Combo Cumbiale",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2026-12-31T23:45:00",
+      "end": "2027-01-01T00:45:00",
+      "startUtc": "2026-12-31T22:45:00Z",
+      "endUtc": "2026-12-31T23:45:00Z",
+      "allDay": false,
+      "venue": "Japengo",
+      "address": "Schaffhausenstraße 113, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/japengo/",
+      "description": "<p>cuuuumbia</p>",
+      "cost": "",
+      "categories": [
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/combo-cumbiale/"
+    },
+    {
+      "id": 872,
+      "title": "Elektruka + friends",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T01:00:00",
+      "end": "2027-01-01T02:00:00",
+      "startUtc": "2027-01-01T00:00:00Z",
+      "endUtc": "2027-01-01T01:00:00Z",
+      "allDay": false,
+      "venue": "Japengo",
+      "address": "Schaffhausenstraße 113, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/japengo/",
+      "description": "<p>Electro-folk bal</p>",
+      "cost": "",
+      "categories": [
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/elektruka-friends/"
+    },
+    {
+      "id": 975,
+      "title": "Klezmer",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T12:30:00",
+      "end": "2027-01-01T13:45:00",
+      "startUtc": "2027-01-01T11:30:00Z",
+      "endUtc": "2027-01-01T12:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Thomas Peters</p>\n<p>Type: music</p>\n<p>&#8220;Lekho Neraneno &#8211; Come, let&#8217;s rejoice&#8221;<br />\nLearning an energetic and joyful Klezmertune by ear.<br />\nInstrumental workshop, not for singers.<br />\nAll Instruments are welcome (strings, winds, harmony instruments, percussion).<br />\nFor Klezmer-beginners and intermediate players.<br />\nLekho Neraneno</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/klezmer/"
+    },
+    {
+      "id": 976,
+      "title": "polyphonic singing of slawo-macedonian song &#8216;Domakine&#8217;",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T12:30:00",
+      "end": "2027-01-01T13:45:00",
+      "startUtc": "2027-01-01T11:30:00Z",
+      "endUtc": "2027-01-01T12:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Katharina Klimsa</p>\n<p>Type: music</p>\n<p>I teach the mainvoice and we try to find more voices together through improvisation and trial and error. Experience in polyphonic singing / improvisation is helpful but not essential</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/polyphonic-singing-of-slawo-macedonian-song-domakine/"
+    },
+    {
+      "id": 977,
+      "title": "Yoga/Meditation",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T12:30:00",
+      "end": "2027-01-01T13:45:00",
+      "startUtc": "2027-01-01T11:30:00Z",
+      "endUtc": "2027-01-01T12:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Max Christensen</p>\n<p>Type: meditation</p>\n<p>Meditation introduction, practising appreciation, 30 minutes of beginner-intermediary Yoga.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/yoga-meditation/"
+    },
+    {
+      "id": 978,
+      "title": "Folk Fun together",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T12:30:00",
+      "end": "2027-01-01T13:45:00",
+      "startUtc": "2027-01-01T11:30:00Z",
+      "endUtc": "2027-01-01T12:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Freja Gitz Lundsgaard</p>\n<p>Type: music</p>\n<p>We play and improvise Nordic folk music</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/folk-fun-together/"
+    },
+    {
+      "id": 979,
+      "title": "Romanian Folk Dances",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T12:30:00",
+      "end": "2027-01-01T13:45:00",
+      "startUtc": "2027-01-01T11:30:00Z",
+      "endUtc": "2027-01-01T12:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Franz Merker</p>\n<p>Type: dance</p>\n<p>No background knowledge needed – just the urge to move. In this workshop we will learn some basic steps to two or three different circle dances from Romania/Moldova. We will have a look into Hora, Sârba and/or Geamparale, depending on what you want to learn most. The dances are in different time meters such as 2/4, 6/16 or 7/16. You do not need any background knowledge for participating. It can be of advantage though if you know a little dancing so far. But don’t worry – the most important thing remains fun 😉</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/romanian-folk-dances/"
+    },
+    {
+      "id": 980,
+      "title": "Kolomyika workshop (Ukraine)",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T14:00:00",
+      "end": "2027-01-01T15:15:00",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T14:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Daria Mishchuk</p>\n<p>Type: music</p>\n<p>Come and learn Ukrainian traditional tune &#8211; Kolomyika. Bring your instrument!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/kolomyika-workshop-ukraine/"
+    },
+    {
+      "id": 981,
+      "title": "Sharing and arranging Occitan Polyphonic song",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T14:00:00",
+      "end": "2027-01-01T15:15:00",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T14:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Claire George</p>\n<p>Type: music</p>\n<p>Vocal stretching<br />\nWorking on earring and reproducing the different intervals of the polyphonic<br />\nLearning 1-2 Occitan polyphonic song<br />\nArranging their polyphony</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/sharing-and-arranging-occitan-polyphonic-song/"
+    },
+    {
+      "id": 982,
+      "title": "Awareness FM &#8211; interest group",
+      "type": "other",
+      "types": [
+        "workshop",
+        "other"
+      ],
+      "start": "2027-01-01T14:00:00",
+      "end": "2027-01-01T15:15:00",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T14:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: FM-Tü Team</p>\n<p>Open discussion rounds about awareness concept/toolkits/&#8221;howtos&#8221; during Folk Marathon</p>",
+      "cost": "",
+      "categories": [
+        "Gathering",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/awareness-fm-interest-group-4/"
+    },
+    {
+      "id": 983,
+      "title": "Finnish Workshop",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T14:00:00",
+      "end": "2027-01-01T15:15:00",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T14:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Vilma Talvitie, Kerttu Sormunen</p>\n<p>Type: music</p>\n<p>We will learn 1-2 traditional songs from Finnish and Karelian folk traditions. The workshop is aimed especially at singers.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/finnish-workshop/"
+    },
+    {
+      "id": 984,
+      "title": "Collective dances from West France / Poitou",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T14:00:00",
+      "end": "2027-01-01T15:15:00",
+      "startUtc": "2027-01-01T13:00:00Z",
+      "endUtc": "2027-01-01T14:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Victor Auberger</p>\n<p>Type: dance</p>\n<p>Poitou region offers a variety of the most heartwarming collective dances in France to my opinion. We will mainly focus on the famous Branle de Noirmoutier then move forward toward getting a grasp on other dances such as Maraîchine, Ronde de Barbâtre, Rond de l&#8217;île d&#8217;Yeu.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/collective-dances-from-west-france-poitou/"
+    },
+    {
+      "id": 985,
+      "title": "Improvisation for string instruments in folk music",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T15:30:00",
+      "end": "2027-01-01T16:45:00",
+      "startUtc": "2027-01-01T14:30:00Z",
+      "endUtc": "2027-01-01T15:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Jonathan Dhondt</p>\n<p>Type: music</p>\n<p>Discover new ways for improvising on your instrument! Starting from ways to approach harmony, groove and simple melodies to free improvisation. All instruments are welcome, but the workshop will be mostly fiddle oriented.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/improvisation-for-string-instruments-in-folk-music/"
+    },
+    {
+      "id": 986,
+      "title": "Vocal improvisation",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T15:30:00",
+      "end": "2027-01-01T16:45:00",
+      "startUtc": "2027-01-01T14:30:00Z",
+      "endUtc": "2027-01-01T15:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Caroline Letur</p>\n<p>Type: music</p>\n<p>Let&#8217;s sing and improvise all together. Let&#8217;s play with drone, timbre, sound and vibration. We will play with some sign language (Vocal Painting)</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/vocal-improvisation/"
+    },
+    {
+      "id": 987,
+      "title": "Galician tambourine",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T15:30:00",
+      "end": "2027-01-01T16:45:00",
+      "startUtc": "2027-01-01T14:30:00Z",
+      "endUtc": "2027-01-01T15:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Noel Rodriguez Rodriguez</p>\n<p>Type: music</p>\n<p>Exposition of Galician folk, from the north-west of Spain, focused on the women voices and tambourines. Learnings of rhythm and singing with tambourines or similar percussion instruments.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/galician-tambourine/"
+    },
+    {
+      "id": 988,
+      "title": "Folk Dances from England, Scotland and beyond",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T15:30:00",
+      "end": "2027-01-01T16:45:00",
+      "startUtc": "2027-01-01T14:30:00Z",
+      "endUtc": "2027-01-01T15:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Mara Ziegler</p>\n<p>Type: dance</p>\n<p>Easy community based dances mainly from Britain (there might be some French dances or others mixed in). Some in small groups (e.g. sets of 8 people in opposite lines), some in a big circle. But all with a focus on encountering others. You will have fun!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/folk-dances-from-england-scotland-and-beyond/"
+    },
+    {
+      "id": 989,
+      "title": "Salsa &#038; Caribbean Dance &#8211; Intermediate 1",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T15:30:00",
+      "end": "2027-01-01T16:45:00",
+      "startUtc": "2027-01-01T14:30:00Z",
+      "endUtc": "2027-01-01T15:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Francisco Alejandro Cortez Fernandez</p>\n<p>Type: dance</p>\n<p>for people who already dance salsa or another partner dance and can hold the<br />\nbasic step and a cross-body lead.Session 1 musicality: dancing the percussion instead of counting, breaks, pauses, playing with the song structure.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/salsa-caribbean-dance-intermediate-1/"
+    },
+    {
+      "id": 990,
+      "title": "Rhythms of Resistance",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T17:00:00",
+      "end": "2027-01-01T18:15:00",
+      "startUtc": "2027-01-01T16:00:00Z",
+      "endUtc": "2027-01-01T17:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: David Kaedi</p>\n<p>Type: music</p>\n<p>Learn the principles and intricate grooves of RoR: a network of activist drumming groups battling against patriarchy, capitalism, racism and all of the evil bullshit. Let the good vibes roll &amp; fight the power! Drums &amp; melody instruments are welcome, but not required</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/rhythms-of-resistance/"
+    },
+    {
+      "id": 991,
+      "title": "Learn a Portuguese tune and maybe dance!?",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T17:00:00",
+      "end": "2027-01-01T18:15:00",
+      "startUtc": "2027-01-01T16:00:00Z",
+      "endUtc": "2027-01-01T17:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Pedro Prata</p>\n<p>Type: dance</p>\n<p>Here we’ll learn a Portuguese folk tune and if there are dancers interested we’ll learn the dance that pairs with it</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/learn-a-portuguese-tune-and-maybe-dance/"
+    },
+    {
+      "id": 992,
+      "title": "Improvisation, General, Balkan-Klezmer",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T17:00:00",
+      "end": "2027-01-01T18:15:00",
+      "startUtc": "2027-01-01T16:00:00Z",
+      "endUtc": "2027-01-01T17:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Sigrid Böhler</p>\n<p>Type: music</p>\n<p>How to do an improvisation. Tipps and tricks for succeeding, even when you get lost :-).<br />\nFor beginners and intermediate instrumentalists, and those who are afraid of improvisation. The example will be on a balkan-klezmer scale. The tipps and tricks are applyable to any genre.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/improvisation-general-balkan-klezmer/"
+    },
+    {
+      "id": 993,
+      "title": "Polish trad bangers 101",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T17:00:00",
+      "end": "2027-01-01T18:15:00",
+      "startUtc": "2027-01-01T16:00:00Z",
+      "endUtc": "2027-01-01T17:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Maciek Furmanczyk</p>\n<p>Type: music</p>\n<p>Have you never heard a Polish tune at a jam session? You do not know anything about Polish traditional music? This will be the great opportunity for you to learn and show off if you ever need to! All instruments welcome</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/polish-trad-bangers-101/"
+    },
+    {
+      "id": 994,
+      "title": "Dances and polyphonic singing from Latvia",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-01T17:00:00",
+      "end": "2027-01-01T18:15:00",
+      "startUtc": "2027-01-01T16:00:00Z",
+      "endUtc": "2027-01-01T17:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Madara Lisovska</p>\n<p>Type: dance</p>\n<p>Latvia &#8211; small country, but so much culture, let me show you some traditional group and couple dances, and embody ancient Latvian experience through polyphonic drone singing. No experience needed. Musicians are also welcome to accompany my mandolin during singing and dancing part</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/dances-and-polyphonic-singing-from-latvia/"
+    },
+    {
+      "id": 873,
+      "title": "Gribouille",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T20:00:00",
+      "end": "2027-01-01T21:30:00",
+      "startUtc": "2027-01-01T19:00:00Z",
+      "endUtc": "2027-01-01T20:30:00Z",
+      "allDay": false,
+      "venue": "Fichte-Haus",
+      "address": "Herrenbergerstraße 40, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/fichtehaus/",
+      "description": "<p>Doors open: 19:30</p>\n<p>Composition, guitar and voice</p>",
+      "cost": "",
+      "categories": [
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/gribouille/"
+    },
+    {
+      "id": 875,
+      "title": "Around the Balkans with Lu",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T20:30:00",
+      "end": "2027-01-01T21:15:00",
+      "startUtc": "2027-01-01T19:30:00Z",
+      "endUtc": "2027-01-01T20:15:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>Doors open: 20:00</p>\n<p>Wanna take a trip around Southeast Europe and the Balkans? Join Lu from Croatia on this short and sweet concert journey told through traditional songs, and discover the wondrous stories of everyday life in the region.</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/around-the-balkans-with-lu/"
+    },
+    {
+      "id": 877,
+      "title": "Rio &#038; Mar",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T20:30:00",
+      "end": "2027-01-01T21:30:00",
+      "startUtc": "2027-01-01T19:30:00Z",
+      "endUtc": "2027-01-01T20:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Keller",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-keller/",
+      "description": "<p>Doors open: 20:00</p>\n<p>Intimate Portuguese story telling/singing (with friends)</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/rio-mar/"
+    },
+    {
+      "id": 879,
+      "title": "FICUS",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T21:00:00",
+      "end": "2027-01-01T21:45:00",
+      "startUtc": "2027-01-01T20:00:00Z",
+      "endUtc": "2027-01-01T20:45:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Doors open: 20:30</p>\n<p>bal folk &#8211; duo</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/ficus/"
+    },
+    {
+      "id": 882,
+      "title": "Opa Opa Orkestra",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T21:00:00",
+      "end": "2027-01-01T22:00:00",
+      "startUtc": "2027-01-01T20:00:00Z",
+      "endUtc": "2027-01-01T21:00:00Z",
+      "allDay": false,
+      "venue": "Null 8 15",
+      "address": "Reutlinger Str. 175, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/null-8-15/",
+      "description": "<p>Doors open: 20:30</p>\n<p>Balkan party brass orchestra</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/opa-opa-orkestra/"
+    },
+    {
+      "id": 876,
+      "title": "Jamie H",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T21:30:00",
+      "end": "2027-01-01T22:30:00",
+      "startUtc": "2027-01-01T20:30:00Z",
+      "endUtc": "2027-01-01T21:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>Couple dances from Sweden and Norway</p>",
+      "cost": "",
+      "categories": [
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/jamie-h/"
+    },
+    {
+      "id": 874,
+      "title": "duo NeoVio",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T21:45:00",
+      "end": "2027-01-01T22:30:00",
+      "startUtc": "2027-01-01T20:45:00Z",
+      "endUtc": "2027-01-01T21:30:00Z",
+      "allDay": false,
+      "venue": "Fichte-Haus",
+      "address": "Herrenbergerstraße 40, 72070, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/fichtehaus/",
+      "description": "<p>relaxing music</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/duo-neovio/"
+    },
+    {
+      "id": 878,
+      "title": "The Central Belters",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T21:45:00",
+      "end": "2027-01-01T22:45:00",
+      "startUtc": "2027-01-01T20:45:00Z",
+      "endUtc": "2027-01-01T21:45:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Keller",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-keller/",
+      "description": "<p>Balfolk + Scandi vibes from Scotland</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/the-central-belters/"
+    },
+    {
+      "id": 880,
+      "title": "Zeepsop folkban",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T22:00:00",
+      "end": "2027-01-01T23:00:00",
+      "startUtc": "2027-01-01T21:00:00Z",
+      "endUtc": "2027-01-01T22:00:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Party / folkband</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/zeepsop-folkban/"
+    },
+    {
+      "id": 1023,
+      "title": "Late night jam (open)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2027-01-01T22:00:00",
+      "end": "2027-01-02T01:30:00",
+      "startUtc": "2027-01-01T21:00:00Z",
+      "endUtc": "2027-01-02T00:30:00Z",
+      "allDay": false,
+      "venue": "Saints&#038;Scholars Bar",
+      "address": "Wilhelmstraße 44, 72074, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/saintsscholars-bar/",
+      "description": "<p>open jam</p>\n<p>End note: until bar closes (provisional calendar end: 01:30)</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jam-4/"
+    },
+    {
+      "id": 883,
+      "title": "Worldwide Welshman &#038; the New Year Orchestra",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T22:15:00",
+      "end": "2027-01-01T23:15:00",
+      "startUtc": "2027-01-01T21:15:00Z",
+      "endUtc": "2027-01-01T22:15:00Z",
+      "allDay": false,
+      "venue": "Null 8 15",
+      "address": "Reutlinger Str. 175, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/null-8-15/",
+      "description": "<p>pan-global tragi-comic alt-pop party band</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/worldwide-welshman-the-new-year-orchestra/"
+    },
+    {
+      "id": 881,
+      "title": "Half Ass Band Squirrel",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T23:15:00",
+      "end": "2027-01-02T00:00:00",
+      "startUtc": "2027-01-01T22:15:00Z",
+      "endUtc": "2027-01-01T23:00:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Scandinavian balfolk crazy times</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/half-ass-band-squirrel/"
+    },
+    {
+      "id": 884,
+      "title": "Shiny Disco Folk",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-01T23:30:00",
+      "end": "2027-01-02T00:45:00",
+      "startUtc": "2027-01-01T22:30:00Z",
+      "endUtc": "2027-01-01T23:45:00Z",
+      "allDay": false,
+      "venue": "Null 8 15",
+      "address": "Reutlinger Str. 175, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/null-8-15/",
+      "description": "<p>Disco bal folk with glitters and lasers</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing",
+        "Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/shiny-disco-folk/"
+    },
+    {
+      "id": 1022,
+      "title": "Late night jams (Full Pass only)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2027-01-01T23:30:00",
+      "end": "2027-01-02T01:30:00",
+      "startUtc": "2027-01-01T22:30:00Z",
+      "endUtc": "2027-01-02T00:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>private event &#8211; geschlossene Gesellschaft &#8211; Full Pass holders only</p>\n<p>End note: open end (provisional calendar end: 01:30)</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jams-4/"
+    },
+    {
+      "id": 995,
+      "title": "Traditional Transylvanian dance music",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T10:00:00",
+      "end": "2027-01-02T11:15:00",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Gert-Jan Clercx</p>\n<p>Type: dance</p>\n<p>An introduction to the village music from Kalotaszeg, Transylvania. We will learn a dance suite (Legényes, Csárdás &#038; Szapora) and learn about its history.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/traditional-transylvanian-dance-music/"
+    },
+    {
+      "id": 996,
+      "title": "Balfolk Bulgarian Trad Fusion",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T10:00:00",
+      "end": "2027-01-02T11:15:00",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Diana Todorova</p>\n<p>Type: dance</p>\n<p>A choreography mix between balfolk dances and bulgarian trad dances.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Balfolk",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/balfolk-bulgarian-trad-fusion/"
+    },
+    {
+      "id": 997,
+      "title": "English Folk",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T10:00:00",
+      "end": "2027-01-02T11:15:00",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Maya McCourt</p>\n<p>Type: music</p>\n<p>An English folk song</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/english-folk/"
+    },
+    {
+      "id": 998,
+      "title": "Cool alternative tunes for danish commondances",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T10:00:00",
+      "end": "2027-01-02T11:15:00",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Christian Skovgaard</p>\n<p>Type: music</p>\n<p>If you feel lost, heartbroken and discontent by playing same tunes for hamburg sekstur, lille englænder and the likes, then this is the workshop for you! I will teach some niche danish tunes for some of the most common commondances. Everybody welcome, but it will mostly be a melody workshop.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/cool-alternative-tunes-for-danish-commondances/"
+    },
+    {
+      "id": 999,
+      "title": "Danses collectives de France / Collective dances from France",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T10:00:00",
+      "end": "2027-01-02T11:15:00",
+      "startUtc": "2027-01-02T09:00:00Z",
+      "endUtc": "2027-01-02T10:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Manon Pibarot</p>\n<p>Type: dance</p>\n<p>Pieds de Biche is a French bal folk duo that loves to highlight the importance of the collective in the dance setting. We will experience circle dances and/or collective solo dances that evoke the sense of the collective and community within us.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Balfolk",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/danses-collectives-de-france-collective-dances-from-france/"
+    },
+    {
+      "id": 1000,
+      "title": "Pick up a gipsy Balkan tune",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T11:30:00",
+      "end": "2027-01-02T12:45:00",
+      "startUtc": "2027-01-02T10:30:00Z",
+      "endUtc": "2027-01-02T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Raphaël Basard</p>\n<p>Type: music</p>\n<p>Learn a piece from Macedonian or Serbian brass band repertoires.<br />\nTaught by ear, open to all instrumentalists.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/pick-up-a-gipsy-balkan-tune/"
+    },
+    {
+      "id": 1001,
+      "title": "Cueca dance workshop",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T11:30:00",
+      "end": "2027-01-02T12:45:00",
+      "startUtc": "2027-01-02T10:30:00Z",
+      "endUtc": "2027-01-02T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Cristóbal Nicolás Araya Altamirano</p>\n<p>Type: dance</p>\n<p>Cueca Chilena &#8211; dance Workshop for beginners (couples): learn how to dance the chilean cueca, a traditional 6/8 ball in which the dancers, who carry a handkerchief in their right hand, trace circular figures, with turns and half-turns, interrupted by various flourishes. If you could bring any kind of (clean) handkerchief or towel, would be amazing.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/cueca-dance-workshop/"
+    },
+    {
+      "id": 1002,
+      "title": "Awareness FM &#8211; interest group",
+      "type": "other",
+      "types": [
+        "workshop",
+        "other"
+      ],
+      "start": "2027-01-02T11:30:00",
+      "end": "2027-01-02T12:45:00",
+      "startUtc": "2027-01-02T10:30:00Z",
+      "endUtc": "2027-01-02T11:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: FM-Tü Team</p>\n<p>Open discussion rounds about awareness concept/toolkits/&#8221;howtos&#8221; during Folk Marathon</p>",
+      "cost": "",
+      "categories": [
+        "Gathering",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/awareness-fm-interest-group-5/"
+    },
+    {
+      "id": 1003,
+      "title": "Song-writing: compose from your own musical background. (part 2)",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T11:30:00",
+      "end": "2027-01-02T13:00:00",
+      "startUtc": "2027-01-02T10:30:00Z",
+      "endUtc": "2027-01-02T12:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Manuel Rosales</p>\n<p>Type: music</p>\n<p>During the second session of this workshop, you will share your results with the group. We will listen to each piece or work in progress.We will work with constructive peer feedback, creating a supportive space to reflect on the different approaches, choices, and possibilities within each song.<br />\nThe aim of the workshop is that by the end of the two 90 minute sessions you will leave with a new song, or a work in progress, as well as a tool-kit of possible starting points to continue developing their songwriting practice. Read more about it on the description of part 1 on 30.12.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/song-writing-compose-from-your-own-musical-background-part-2/"
+    },
+    {
+      "id": 1004,
+      "title": "Welsh song and dance",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T14:45:00",
+      "end": "2027-01-02T16:00:00",
+      "startUtc": "2027-01-02T13:45:00Z",
+      "endUtc": "2027-01-02T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Liam Rickard</p>\n<p>Type: music</p>\n<p>Liam will teach a song in Cymraeg (the Welsh language). Welsh is a minority language spoken in Cymru/Wales. He will teach some popular Welsh folk dance moves which you can incorporate into your own dances. These will bel arranged into a routine to fit with the song. The song will be a simple melody along with some lyrics. You will be invited to learn the lyrics, or just the melody, or both.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/welsh-song-and-dance/"
+    },
+    {
+      "id": 1005,
+      "title": "Andean music",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T14:45:00",
+      "end": "2027-01-02T16:00:00",
+      "startUtc": "2027-01-02T13:45:00Z",
+      "endUtc": "2027-01-02T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Jose Ignacio Monzon Lopez</p>\n<p>Type: music and dance</p>\n<p>Sanjuanito from ecuador incluiding dance and music.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/andean-music/"
+    },
+    {
+      "id": 1006,
+      "title": "mantra singing",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T14:45:00",
+      "end": "2027-01-02T16:00:00",
+      "startUtc": "2027-01-02T13:45:00Z",
+      "endUtc": "2027-01-02T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Lydia Mentink</p>\n<p>Type: music</p>\n<p>Mantras are simple repetitive melodies, often with a religious background.<br />\nSinging is quite easy, and finding the harmonies too. Take time to sing, relax and connect.<br />\nWe&#8217;ll do some more secular mantra&#8217;s, from native America, but we might also do some  from Tibet and India</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/mantra-singing/"
+    },
+    {
+      "id": 1007,
+      "title": "Next FM gathering",
+      "type": "other",
+      "types": [
+        "workshop",
+        "other"
+      ],
+      "start": "2027-01-02T14:45:00",
+      "end": "2027-01-02T16:00:00",
+      "startUtc": "2027-01-02T13:45:00Z",
+      "endUtc": "2027-01-02T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: FM-Tü Team</p>\n<p>next FM editions &#8211; little introduction to how to FM</p>",
+      "cost": "",
+      "categories": [
+        "Gathering",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/next-fm-gathering/"
+    },
+    {
+      "id": 1008,
+      "title": "Austrian Threesome",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T14:45:00",
+      "end": "2027-01-02T16:00:00",
+      "startUtc": "2027-01-02T13:45:00Z",
+      "endUtc": "2027-01-02T15:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Gunther Skala</p>\n<p>Type: dance</p>\n<p>Let&#8217;s have some fun in a group of three people. You&#8217;ll learn some nice Austrian moves. Experience to go down, swing around, fly high and end up as a tight knot.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/austrian-threesome/"
+    },
+    {
+      "id": 1009,
+      "title": "RØROSPOLS",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T16:15:00",
+      "end": "2027-01-02T17:30:00",
+      "startUtc": "2027-01-02T15:15:00Z",
+      "endUtc": "2027-01-02T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>With: Åsmund Dahlin Johansen</p>\n<p>Type: dance</p>\n<p>Rørospols is one of the most popular folk dances found in the Norwegian folk scene. Trance inducing, gently rolling and rhythmically stimulating for young and old. Beginner and expert friendly. We will learn to find the rhythm, the &#8220;svikt&#8221; (how to sink into the dance), steps, and as many of the &#8220;turer&#8221; (parts of the dance) as we have time for. Welcome!</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/rorospols/"
+    },
+    {
+      "id": 1010,
+      "title": "Acoustic sampling",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T16:15:00",
+      "end": "2027-01-02T17:30:00",
+      "startUtc": "2027-01-02T15:15:00Z",
+      "endUtc": "2027-01-02T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>With: Jeroen Laureyssens</p>\n<p>Type: music</p>\n<p>Working with motives of a tune to create something new</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/acoustic-sampling/"
+    },
+    {
+      "id": 1011,
+      "title": "Introduction to Contact Improvisation",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T16:15:00",
+      "end": "2027-01-02T17:30:00",
+      "startUtc": "2027-01-02T15:15:00Z",
+      "endUtc": "2027-01-02T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: White Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/white-room/",
+      "description": "<p>With: Caren Niemann</p>\n<p>Type: dance</p>\n<p>Contact Improvisation is based on listening and full presence. We will enjoy and explore the pleasure when you hand in your weight &#8211; to the ground, to another person, to your own structure.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/introduction-to-contact-improvisation/"
+    },
+    {
+      "id": 1012,
+      "title": "Portuguese roots",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T16:15:00",
+      "end": "2027-01-02T17:30:00",
+      "startUtc": "2027-01-02T15:15:00Z",
+      "endUtc": "2027-01-02T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Ines Lapa</p>\n<p>Type: music</p>\n<p>We will learn how to sing and play a couple of Portuguese traditional songs</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/portuguese-roots/"
+    },
+    {
+      "id": 1013,
+      "title": "Salsa &#038; Caribbean Dance &#8211; Intermediate 2",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T16:15:00",
+      "end": "2027-01-02T17:30:00",
+      "startUtc": "2027-01-02T15:15:00Z",
+      "endUtc": "2027-01-02T16:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: Francisco Alejandro Cortez Fernandez</p>\n<p>Type: dance</p>\n<p>Intermediate 2 body movement and variation:<br />\nhip and torso articulation, more complex turn patterns, and how salsa connects to the<br />\nwider Caribbean family son, cha-cha-chá, a touch of merengue and cumbia so you can adapt when the music changes under your feet.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/salsa-caribbean-dance-intermediate-2/"
+    },
+    {
+      "id": 1014,
+      "title": "english tunes",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T17:45:00",
+      "end": "2027-01-02T19:00:00",
+      "startUtc": "2027-01-02T16:45:00Z",
+      "endUtc": "2027-01-02T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Red Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/red-room/",
+      "description": "<p>With: Ben Leijendeckers</p>\n<p>Type: music</p>\n<p>come and learn a few tunes from the english tradition! we will probably focus on tunes from the south of england, as that&#8217;s my home tradition but i can&#8217;t guarantee that. suitable for all instruments that are happy to learn melodies by ear although we might talk a little about backing too. i will choose what key the tunes will be taught in based on the instruments that show up. this workshop is not for vocalists or percussionists.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Tune Learning",
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/english-tunes/"
+    },
+    {
+      "id": 1015,
+      "title": "Vilma Talvitie",
+      "type": "workshop",
+      "types": [
+        "workshop"
+      ],
+      "start": "2027-01-02T17:45:00",
+      "end": "2027-01-02T19:00:00",
+      "startUtc": "2027-01-02T16:45:00Z",
+      "endUtc": "2027-01-02T18:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Blue Room",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/blue-room/",
+      "description": "<p>With: The Independent Artist Toolkit</p>\n<p>Being an independent artist is about much more than making art, music and performing. How do you find opportunities, promote your work, manage your time and build relationships that help your music reach new audiences?<br />\nDrawing on my 15 years of experience as an independent artist working internationally, I&#8217;ll share practical insights, lessons learned and useful tools. We&#8217;ll explore the challenges and possibilities of working independently, share experiences and look at ways to manage your work, build a team, promote releases and connect with your audience.<br />\nA practical workshop for artists and musicians who want to take their artistic work forward and build a sustainable career on their own terms.</p>\n<p><em>Suggested workshop donation: 6-8 Euro</em></p>",
+      "cost": "€6 – €8",
+      "categories": [
+        "Workshop"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/vilma-talvitie-2/"
+    },
+    {
+      "id": 888,
+      "title": "Salt Moon",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T20:00:00",
+      "end": "2027-01-02T20:45:00",
+      "startUtc": "2027-01-02T19:00:00Z",
+      "endUtc": "2027-01-02T19:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Foyer",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-foyer/",
+      "description": "<p>Doors open: 19:30</p>\n<p>Singer-songwriter</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/salt-moon/"
+    },
+    {
+      "id": 895,
+      "title": "JumpElf",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T20:30:00",
+      "end": "2027-01-02T21:30:00",
+      "startUtc": "2027-01-02T19:30:00Z",
+      "endUtc": "2027-01-02T20:30:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Doors open: 20:00</p>\n<p>Balfolk</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/jumpelf/"
+    },
+    {
+      "id": 885,
+      "title": "Nayla",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T21:00:00",
+      "end": "2027-01-02T21:15:00",
+      "startUtc": "2027-01-02T20:00:00Z",
+      "endUtc": "2027-01-02T20:15:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>Doors open: 20:30</p>\n<p>Violin</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/nayla/"
+    },
+    {
+      "id": 889,
+      "title": "Duo Clercx",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T21:00:00",
+      "end": "2027-01-02T22:30:00",
+      "startUtc": "2027-01-02T20:00:00Z",
+      "endUtc": "2027-01-02T21:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Foyer",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-foyer/",
+      "description": "<p>Balfolk dance night</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/duo-clercx/"
+    },
+    {
+      "id": 890,
+      "title": "Bald Folk",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T21:00:00",
+      "end": "2027-01-02T21:30:00",
+      "startUtc": "2027-01-02T20:00:00Z",
+      "endUtc": "2027-01-02T20:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>Doors open: 20:30</p>\n<p>Tender and joyful bal folk classics revived by voice, violin, viola and guitar.</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/bald-folk/"
+    },
+    {
+      "id": 893,
+      "title": "Manu Rosales",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T21:00:00",
+      "end": "2027-01-02T22:00:00",
+      "startUtc": "2027-01-02T20:00:00Z",
+      "endUtc": "2027-01-02T21:00:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>Doors open: 20:30</p>\n<p>Volver siguiendo (Return in continuation)</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/manu-rosales/"
+    },
+    {
+      "id": 891,
+      "title": "Duo Marlard Unbekandt",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T21:45:00",
+      "end": "2027-01-02T22:30:00",
+      "startUtc": "2027-01-02T20:45:00Z",
+      "endUtc": "2027-01-02T21:30:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>Bal folk concert</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/duo-marlard-unbekandt/"
+    },
+    {
+      "id": 896,
+      "title": "Rhubarb Deficiency",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T21:45:00",
+      "end": "2027-01-02T23:15:00",
+      "startUtc": "2027-01-02T20:45:00Z",
+      "endUtc": "2027-01-02T22:15:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Danish Power Ball</p>",
+      "cost": "",
+      "categories": [
+        "For dancing"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/rhubarb-deficiency/"
+    },
+    {
+      "id": 1025,
+      "title": "Late night jam (open)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2027-01-02T22:00:00",
+      "end": "2027-01-03T01:30:00",
+      "startUtc": "2027-01-02T21:00:00Z",
+      "endUtc": "2027-01-03T00:30:00Z",
+      "allDay": false,
+      "venue": "Saints&#038;Scholars Bar",
+      "address": "Wilhelmstraße 44, 72074, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/saintsscholars-bar/",
+      "description": "<p>open jam</p>\n<p>End note: until bar closes (provisional calendar end: 01:30)</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jam-5/"
+    },
+    {
+      "id": 886,
+      "title": "No name yet (Sebastian)",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T22:30:00",
+      "end": "2027-01-02T23:00:00",
+      "startUtc": "2027-01-02T21:30:00Z",
+      "endUtc": "2027-01-02T22:00:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Theatersaal",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-theatersaal/",
+      "description": "<p>Tunes with UK friends</p>",
+      "cost": "",
+      "categories": [
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/no-name-yet-sebastian/"
+    },
+    {
+      "id": 894,
+      "title": "Duo Akleja",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T22:30:00",
+      "end": "2027-01-02T23:30:00",
+      "startUtc": "2027-01-02T21:30:00Z",
+      "endUtc": "2027-01-02T22:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>.. ..</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/duo-akleja/"
+    },
+    {
+      "id": 892,
+      "title": "Ohlala",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T22:45:00",
+      "end": "2027-01-02T23:45:00",
+      "startUtc": "2027-01-02T21:45:00Z",
+      "endUtc": "2027-01-02T22:45:00Z",
+      "allDay": false,
+      "venue": "Sudhaus: Werkstattraum",
+      "address": "Hechinger Straße 203, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/sudhaus-werkstattraum/",
+      "description": "<p>big mix balkan-manouche-bal folk ex,</p>",
+      "cost": "",
+      "categories": [
+        "Balfolk",
+        "For dancing",
+        "For listening"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/ohlala/"
+    },
+    {
+      "id": 897,
+      "title": "Big Bad Ceilidh Band",
+      "type": "performance",
+      "types": [
+        "performance"
+      ],
+      "start": "2027-01-02T23:30:00",
+      "end": "2027-01-03T01:00:00",
+      "startUtc": "2027-01-02T22:30:00Z",
+      "endUtc": "2027-01-03T00:00:00Z",
+      "allDay": false,
+      "venue": "Salsamara",
+      "address": "Provenceweg 22, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/salsamara/",
+      "description": "<p>Traditional Scottish Ceilidh dance party</p>",
+      "cost": "",
+      "categories": [
+        "For dancing",
+        "Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/big-bad-ceilidh-band/"
+    },
+    {
+      "id": 1024,
+      "title": "Late night jams (Full Pass only)",
+      "type": "jam",
+      "types": [
+        "jam"
+      ],
+      "start": "2027-01-02T23:30:00",
+      "end": "2027-01-03T01:30:00",
+      "startUtc": "2027-01-02T22:30:00Z",
+      "endUtc": "2027-01-03T00:30:00Z",
+      "allDay": false,
+      "venue": "Epplehaus: Saal",
+      "address": "Karlstraße 13, 72072, Tübingen",
+      "venueUrl": "https://tuebingen.folkmarathon.org/venue/epplehaus-saal/",
+      "description": "<p>private event &#8211; geschlossene Gesellschaft &#8211; Full Pass holders only</p>\n<p>End note: open end (provisional calendar end: 01:30)</p>",
+      "cost": "",
+      "categories": [
+        "Jam",
+        "Late-Night After-Party"
+      ],
+      "url": "https://tuebingen.folkmarathon.org/event/late-night-jams-5/"
+    }
+  ]
+}
